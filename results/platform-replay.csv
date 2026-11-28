@@ -1,0 +1,4 @@
+policy,category,tenant,offered,committed,offered_per_s,offered_bytes_per_s,admitted,useful,useful_per_s,useful_fraction,rejected,dropped,coalesced,stale,timeout,outstanding,conflict,misses,retries,shield_blocks,sends,bytes,cpu,bytes_per_useful,p50_ms,p95_ms,p99_ms,p999_ms,aoi_p95_ms,lag_p95,jain,min_tenant_completion,forecast_mae,forecast_rmse,interval_coverage
+fifo,0,*,7,7,14.0,14340.0,7,7,14.0,1.0,0,0,0,0,0,0,0,0,0,0,7,7170,53,1024.2857142857142,100.0,200.0,200.0,,,,1.0,1.0,,,
+edf,0,*,7,7,14.0,14340.0,7,7,14.0,1.0,0,0,0,0,0,0,0,0,0,0,7,7170,53,1024.2857142857142,100.0,200.0,200.0,,,,1.0,1.0,,,
+psis,0,*,7,7,14.0,14340.0,7,7,14.0,1.0,0,0,0,0,0,0,0,0,0,0,7,7170,53,1024.2857142857142,100.0,200.0,200.0,,,,1.0,1.0,10.30878125,11.116769645344652,0

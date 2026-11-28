@@ -1,0 +1,1471 @@
+{
+  "comparisons": {
+    "cpu_only": {
+      "psis": {
+        "on_time_fraction": {
+          "treatment": 0.23181550349871935,
+          "comparator": 0.211521343233424,
+          "paired_delta": 0.020294160265295347,
+          "ci95": [
+            0.018740136222509553,
+            0.02203500493749485
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5410.0,
+          "comparator": 5200.0,
+          "paired_delta": 210.0,
+          "ci95": [
+            160.0,
+            280.0
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "useful_fraction": {
+          "treatment": 0.4265732493097962,
+          "comparator": 0.42659355523547804,
+          "paired_delta": -2.030592568184053e-05,
+          "ci95": [
+            -0.0009607622607444216,
+            0.0009052621381153439
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 3,
+          "losses": 3
+        },
+        "aoi_p95_ms": {
+          "treatment": 2040.0,
+          "comparator": 1990.0,
+          "paired_delta": 50.0,
+          "ci95": [
+            -20.0,
+            135.24999999999977
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 6,
+          "losses": 1
+        },
+        "jain": {
+          "treatment": 0.9997821123561825,
+          "comparator": 0.9997678595195822,
+          "paired_delta": 1.4252836600336938e-05,
+          "ci95": [
+            -1.4630377703420681e-05,
+            4.2867257469276776e-05
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 6,
+          "losses": 1
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 945.9597567567567,
+          "comparator": 142.28197297297297,
+          "paired_delta": 803.6777837837839,
+          "ci95": [
+            724.0647371621623,
+            888.0541878378378
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": true
+      },
+      "edf": {
+        "on_time_fraction": {
+          "treatment": 0.23181550349871935,
+          "comparator": 0.17324473931732526,
+          "paired_delta": 0.0585707641813941,
+          "ci95": [
+            0.03572022294909102,
+            0.08426137459571517
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5410.0,
+          "comparator": 3938.8,
+          "paired_delta": 1471.2,
+          "ci95": [
+            1280.0,
+            1660.63
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "useful_fraction": {
+          "treatment": 0.4265732493097962,
+          "comparator": 0.3599864849223457,
+          "paired_delta": 0.06658676438745048,
+          "ci95": [
+            0.0550899883579494,
+            0.07824868118370136
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "aoi_p95_ms": {
+          "treatment": 2040.0,
+          "comparator": 4280.0,
+          "paired_delta": -2240.0,
+          "ci95": [
+            -2450.0,
+            -1994.7500000000002
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "jain": {
+          "treatment": 0.9997821123561825,
+          "comparator": 0.9977551066569057,
+          "paired_delta": 0.0020270056992768627,
+          "ci95": [
+            0.0013271252251618113,
+            0.0027777252726687387
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 945.9597567567567,
+          "comparator": 101.0158918918919,
+          "paired_delta": 844.9438648648648,
+          "ci95": [
+            755.1674810810811,
+            936.3814979729729
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": true
+      },
+      "edf_transformed": {
+        "on_time_fraction": {
+          "treatment": 0.23181550349871935,
+          "comparator": 0.2092455662896603,
+          "paired_delta": 0.022569937209059043,
+          "ci95": [
+            0.019776496535907052,
+            0.025038330962724915
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5410.0,
+          "comparator": 5248.7,
+          "paired_delta": 161.2999999999999,
+          "ci95": [
+            93.41749999999959,
+            219.80000000000018
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "useful_fraction": {
+          "treatment": 0.4265732493097962,
+          "comparator": 0.4607131501555975,
+          "paired_delta": -0.034139900845801305,
+          "ci95": [
+            -0.0433509734596467,
+            -0.02567477611570242
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "aoi_p95_ms": {
+          "treatment": 2040.0,
+          "comparator": 2162.5,
+          "paired_delta": -122.5,
+          "ci95": [
+            -242.5,
+            -7.5
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 2,
+          "losses": 6
+        },
+        "jain": {
+          "treatment": 0.9997821123561825,
+          "comparator": 0.9997653891876829,
+          "paired_delta": 1.6723168499632733e-05,
+          "ci95": [
+            -2.8131322009651293e-05,
+            6.351992158931887e-05
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 1,
+          "losses": 4
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 945.9597567567567,
+          "comparator": 73.0982972972973,
+          "paired_delta": 872.8614594594595,
+          "ci95": [
+            788.3002148648649,
+            958.4738263513512
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": false
+      },
+      "no_prediction": {
+        "on_time_fraction": {
+          "treatment": 0.23181550349871935,
+          "comparator": 0.23181550349871935,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5410.0,
+          "comparator": 5410.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "useful_fraction": {
+          "treatment": 0.4265732493097962,
+          "comparator": 0.4265732493097962,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "aoi_p95_ms": {
+          "treatment": 2040.0,
+          "comparator": 2040.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "jain": {
+          "treatment": 0.9997821123561825,
+          "comparator": 0.9997821123561825,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 945.9597567567567,
+          "comparator": 845.3806486486486,
+          "paired_delta": 100.57910810810812,
+          "ci95": [
+            34.40550337837838,
+            151.1315993243243
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "passes_point_targets": false
+      },
+      "no_bottleneck_actions": {
+        "on_time_fraction": {
+          "treatment": 0.23181550349871935,
+          "comparator": 0.23181550349871935,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5410.0,
+          "comparator": 5410.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "useful_fraction": {
+          "treatment": 0.4265732493097962,
+          "comparator": 0.4265732493097962,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "aoi_p95_ms": {
+          "treatment": 2040.0,
+          "comparator": 2040.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "jain": {
+          "treatment": 0.9997821123561825,
+          "comparator": 0.9997821123561825,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 945.9597567567567,
+          "comparator": 790.5530540540541,
+          "paired_delta": 155.40670270270272,
+          "ci95": [
+            93.42685270270269,
+            211.13433648648646
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "passes_point_targets": false
+      },
+      "no_recovery_score": {
+        "on_time_fraction": {
+          "treatment": 0.23181550349871935,
+          "comparator": 0.22900646084769033,
+          "paired_delta": 0.0028090426510290036,
+          "ci95": [
+            0.0011829721034399049,
+            0.0043106628638062295
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 4,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5410.0,
+          "comparator": 5379.299999999999,
+          "paired_delta": 30.700000000000454,
+          "ci95": [
+            -8.157499999999493,
+            60.40000000000073
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 5,
+          "losses": 1
+        },
+        "useful_fraction": {
+          "treatment": 0.4265732493097962,
+          "comparator": 0.42595079153448256,
+          "paired_delta": 0.0006224577753136285,
+          "ci95": [
+            -4.049404653804071e-06,
+            0.0013852337245351394
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 3,
+          "losses": 2
+        },
+        "aoi_p95_ms": {
+          "treatment": 2040.0,
+          "comparator": 1970.0,
+          "paired_delta": 70.0,
+          "ci95": [
+            -10.0,
+            135.24999999999977
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 2,
+          "losses": 2
+        },
+        "jain": {
+          "treatment": 0.9997821123561825,
+          "comparator": 0.9997714734885451,
+          "paired_delta": 1.0638867637391414e-05,
+          "ci95": [
+            -1.6321353332293676e-06,
+            2.848378428424891e-05
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 5,
+          "losses": 3
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 945.9597567567567,
+          "comparator": 770.9396756756756,
+          "paired_delta": 175.02008108108112,
+          "ci95": [
+            108.03062162162168,
+            245.26392162162156
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "passes_point_targets": false
+      }
+    },
+    "wire_only": {
+      "psis": {
+        "on_time_fraction": {
+          "treatment": 0.3576134070321048,
+          "comparator": 0.5309692222279297,
+          "paired_delta": -0.17335581519582494,
+          "ci95": [
+            -0.189258795598666,
+            -0.15567098011119532
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "p99_ms": {
+          "treatment": 3092.5,
+          "comparator": 2890.7999999999993,
+          "paired_delta": 201.70000000000073,
+          "ci95": [
+            120.63249999999996,
+            292.2625000000008
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "useful_fraction": {
+          "treatment": 0.36819468327455845,
+          "comparator": 0.4016312519415187,
+          "paired_delta": -0.033436568666960306,
+          "ci95": [
+            -0.03996423638444649,
+            -0.027218686134010548
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "aoi_p95_ms": {
+          "treatment": 15985.0,
+          "comparator": 12935.0,
+          "paired_delta": 3050.0,
+          "ci95": [
+            1661.625,
+            4524.437499999999
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 1,
+          "losses": 1
+        },
+        "jain": {
+          "treatment": 0.9993719638591332,
+          "comparator": 0.9996052345435217,
+          "paired_delta": -0.00023327068438849796,
+          "ci95": [
+            -0.0004015308973291484,
+            -8.088144620525044e-05
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 0,
+          "losses": 7
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1549.4023513513514,
+          "comparator": 159.0183243243243,
+          "paired_delta": 1390.384027027027,
+          "ci95": [
+            1312.3053067567566,
+            1487.7580675675674
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": false
+      },
+      "edf": {
+        "on_time_fraction": {
+          "treatment": 0.3576134070321048,
+          "comparator": 0.0913967524190794,
+          "paired_delta": 0.2662166546130254,
+          "ci95": [
+            0.24381385557568294,
+            0.2863427140783705
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 3092.5,
+          "comparator": 3330.0,
+          "paired_delta": -237.5,
+          "ci95": [
+            -347.35749999999905,
+            -110.0
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 1,
+          "losses": 8
+        },
+        "useful_fraction": {
+          "treatment": 0.36819468327455845,
+          "comparator": 0.028645743496276705,
+          "paired_delta": 0.3395489397782817,
+          "ci95": [
+            0.3335790392762958,
+            0.34680875149459567
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "aoi_p95_ms": {
+          "treatment": 15985.0,
+          "comparator": 4355.0,
+          "paired_delta": 11630.0,
+          "ci95": [
+            10373.4375,
+            13022.625
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "jain": {
+          "treatment": 0.9993719638591332,
+          "comparator": 0.9976378138708959,
+          "paired_delta": 0.0017341499882372545,
+          "ci95": [
+            0.0011089444075290788,
+            0.0023721778837458517
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1549.4023513513514,
+          "comparator": 139.33127027027027,
+          "paired_delta": 1410.071081081081,
+          "ci95": [
+            1329.2219155405405,
+            1509.1010439189188
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": true
+      },
+      "edf_transformed": {
+        "on_time_fraction": {
+          "treatment": 0.3576134070321048,
+          "comparator": 0.4184199525895583,
+          "paired_delta": -0.060806545557453476,
+          "ci95": [
+            -0.07893897731196746,
+            -0.04306353869377337
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "p99_ms": {
+          "treatment": 3092.5,
+          "comparator": 2910.1,
+          "paired_delta": 182.4000000000001,
+          "ci95": [
+            42.57000000000107,
+            331.9650000000005
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 2,
+          "losses": 1
+        },
+        "useful_fraction": {
+          "treatment": 0.36819468327455845,
+          "comparator": 0.40374089903858884,
+          "paired_delta": -0.03554621576403042,
+          "ci95": [
+            -0.041864401497970445,
+            -0.029022807034885002
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "aoi_p95_ms": {
+          "treatment": 15985.0,
+          "comparator": 14415.0,
+          "paired_delta": 1570.0,
+          "ci95": [
+            381.75000000000006,
+            2823.1249999999995
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "jain": {
+          "treatment": 0.9993719638591332,
+          "comparator": 0.9997525635441782,
+          "paired_delta": -0.00038059968504497996,
+          "ci95": [
+            -0.0006003984163982873,
+            -0.00018993938948521193
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 0,
+          "losses": 8
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1549.4023513513514,
+          "comparator": 97.00562162162163,
+          "paired_delta": 1452.3967297297297,
+          "ci95": [
+            1371.7367108108108,
+            1553.1572621621622
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": false
+      },
+      "no_prediction": {
+        "on_time_fraction": {
+          "treatment": 0.3576134070321048,
+          "comparator": 0.3576558166155066,
+          "paired_delta": -4.240958340183676e-05,
+          "ci95": [
+            -0.009765792758324038,
+            0.008135076835038989
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 2,
+          "losses": 3
+        },
+        "p99_ms": {
+          "treatment": 3092.5,
+          "comparator": 3101.2,
+          "paired_delta": -8.700000000000045,
+          "ci95": [
+            -68.87749999999988,
+            49.70000000000141
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 4,
+          "losses": 3
+        },
+        "useful_fraction": {
+          "treatment": 0.36819468327455845,
+          "comparator": 0.36799322276415314,
+          "paired_delta": 0.0002014605104052769,
+          "ci95": [
+            -0.0019164163080325142,
+            0.002500833123398776
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 2,
+          "losses": 4
+        },
+        "aoi_p95_ms": {
+          "treatment": 15985.0,
+          "comparator": 15735.0,
+          "paired_delta": 250.0,
+          "ci95": [
+            -185.125,
+            637.6249999999999
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "jain": {
+          "treatment": 0.9993719638591332,
+          "comparator": 0.9993174853221175,
+          "paired_delta": 5.447853701563421e-05,
+          "ci95": [
+            -8.901831320984155e-05,
+            0.0001932220125355185
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1549.4023513513514,
+          "comparator": 1464.9531351351352,
+          "paired_delta": 84.44921621621617,
+          "ci95": [
+            10.543765540540486,
+            174.18693040540538
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "passes_point_targets": false
+      },
+      "no_bottleneck_actions": {
+        "on_time_fraction": {
+          "treatment": 0.3576134070321048,
+          "comparator": 0.351425221705371,
+          "paired_delta": 0.006188185326733786,
+          "ci95": [
+            0.0011618136955987815,
+            0.011162340186632735
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 2,
+          "losses": 2
+        },
+        "p99_ms": {
+          "treatment": 3092.5,
+          "comparator": 3096.7,
+          "paired_delta": -4.199999999999591,
+          "ci95": [
+            -31.367499999999353,
+            18.92499999999982
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 6,
+          "losses": 2
+        },
+        "useful_fraction": {
+          "treatment": 0.36819468327455845,
+          "comparator": 0.3672140583141197,
+          "paired_delta": 0.0009806249604387752,
+          "ci95": [
+            -0.0006217651903310418,
+            0.002697556250294753
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 4,
+          "losses": 1
+        },
+        "aoi_p95_ms": {
+          "treatment": 15985.0,
+          "comparator": 16047.5,
+          "paired_delta": -62.5,
+          "ci95": [
+            -338.8125,
+            276.24999999999886
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 5,
+          "losses": 4
+        },
+        "jain": {
+          "treatment": 0.9993719638591332,
+          "comparator": 0.9994203794743406,
+          "paired_delta": -4.841561520735338e-05,
+          "ci95": [
+            -0.0001990854008383844,
+            5.311004339814044e-05
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 4,
+          "losses": 4
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1549.4023513513514,
+          "comparator": 979.428972972973,
+          "paired_delta": 569.9733783783784,
+          "ci95": [
+            476.42820810810815,
+            651.7723486486486
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": false
+      },
+      "no_recovery_score": {
+        "on_time_fraction": {
+          "treatment": 0.3576134070321048,
+          "comparator": 0.3712806095894307,
+          "paired_delta": -0.013667202557325942,
+          "ci95": [
+            -0.019999898013858798,
+            -0.007498876004175262
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 0,
+          "losses": 8
+        },
+        "p99_ms": {
+          "treatment": 3092.5,
+          "comparator": 3031.5999999999995,
+          "paired_delta": 60.90000000000032,
+          "ci95": [
+            -2.5099999999988536,
+            124.88000000000069
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 1,
+          "losses": 3
+        },
+        "useful_fraction": {
+          "treatment": 0.36819468327455845,
+          "comparator": 0.3719170248197072,
+          "paired_delta": -0.003722341545148722,
+          "ci95": [
+            -0.005151545511909168,
+            -0.002406256533158667
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "aoi_p95_ms": {
+          "treatment": 15985.0,
+          "comparator": 15232.5,
+          "paired_delta": 752.5,
+          "ci95": [
+            428.6875,
+            1143.8125
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "jain": {
+          "treatment": 0.9993719638591332,
+          "comparator": 0.9993641503207333,
+          "paired_delta": 7.813538399825682e-06,
+          "ci95": [
+            -0.00015075794154737116,
+            0.00017789422412793293
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 1,
+          "losses": 4
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1549.4023513513514,
+          "comparator": 971.985,
+          "paired_delta": 577.4173513513513,
+          "ci95": [
+            515.3772614864864,
+            658.0434824324324
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": false
+      }
+    },
+    "mixed": {
+      "psis": {
+        "on_time_fraction": {
+          "treatment": 0.5493027187908165,
+          "comparator": 0.7019639734243237,
+          "paired_delta": -0.1526612546335072,
+          "ci95": [
+            -0.17555734480381968,
+            -0.13090625285559346
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "p99_ms": {
+          "treatment": 2559.5000000000005,
+          "comparator": 2277.8999999999996,
+          "paired_delta": 281.6000000000008,
+          "ci95": [
+            192.10000000000036,
+            369.7625000000002
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 1,
+          "losses": 0
+        },
+        "useful_fraction": {
+          "treatment": 0.40336087931500886,
+          "comparator": 0.4552475779681864,
+          "paired_delta": -0.05188669865317753,
+          "ci95": [
+            -0.057408634692309723,
+            -0.04630396148397858
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "aoi_p95_ms": {
+          "treatment": 9352.5,
+          "comparator": 6130.0,
+          "paired_delta": 3222.5,
+          "ci95": [
+            2325.8125,
+            4095.4999999999995
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "jain": {
+          "treatment": 0.9997902537096103,
+          "comparator": 0.9998809015058463,
+          "paired_delta": -9.06477962359431e-05,
+          "ci95": [
+            -0.00015791773858778751,
+            -2.4585513458863246e-05
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 1,
+          "losses": 7
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1071.6366216216215,
+          "comparator": 127.09059459459459,
+          "paired_delta": 944.546027027027,
+          "ci95": [
+            864.0118682432433,
+            1018.8119594594594
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": false
+      },
+      "edf": {
+        "on_time_fraction": {
+          "treatment": 0.5493027187908165,
+          "comparator": 0.16234063010783156,
+          "paired_delta": 0.38696208868298493,
+          "ci95": [
+            0.36657075775580733,
+            0.4102620797876154
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 2559.5000000000005,
+          "comparator": 3126.2,
+          "paired_delta": -566.6999999999996,
+          "ci95": [
+            -752.9724999999991,
+            -382.98000000000013
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "useful_fraction": {
+          "treatment": 0.40336087931500886,
+          "comparator": 0.10299155657521192,
+          "paired_delta": 0.30036932273979694,
+          "ci95": [
+            0.2908845550075629,
+            0.30965523099487813
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "aoi_p95_ms": {
+          "treatment": 9352.5,
+          "comparator": 3992.5,
+          "paired_delta": 5360.0,
+          "ci95": [
+            4054.875,
+            6550.0
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "jain": {
+          "treatment": 0.9997902537096103,
+          "comparator": 0.9976352407137598,
+          "paired_delta": 0.002155012995850569,
+          "ci95": [
+            0.0014934612619337028,
+            0.002777762889456411
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1071.6366216216215,
+          "comparator": 111.80875675675676,
+          "paired_delta": 959.8278648648649,
+          "ci95": [
+            883.1883128378378,
+            1033.0440655405405
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": true
+      },
+      "edf_transformed": {
+        "on_time_fraction": {
+          "treatment": 0.5493027187908165,
+          "comparator": 0.6475488791887635,
+          "paired_delta": -0.09824616039794701,
+          "ci95": [
+            -0.12579824609510018,
+            -0.07038512892088437
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "p99_ms": {
+          "treatment": 2559.5000000000005,
+          "comparator": 2219.2999999999993,
+          "paired_delta": 340.20000000000095,
+          "ci95": [
+            225.23750000000135,
+            449.80500000000075
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "useful_fraction": {
+          "treatment": 0.40336087931500886,
+          "comparator": 0.4762251350981022,
+          "paired_delta": -0.07286425578309337,
+          "ci95": [
+            -0.07895420701050677,
+            -0.0662492766847743
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "aoi_p95_ms": {
+          "treatment": 9352.5,
+          "comparator": 7875.0,
+          "paired_delta": 1477.5,
+          "ci95": [
+            604.875,
+            2486.3125
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "jain": {
+          "treatment": 0.9997902537096103,
+          "comparator": 0.999897652073113,
+          "paired_delta": -0.0001073983635027087,
+          "ci95": [
+            -0.00018168223277969714,
+            -3.9136357600700936e-05
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 2,
+          "losses": 7
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1071.6366216216215,
+          "comparator": 71.21113513513514,
+          "paired_delta": 1000.4254864864865,
+          "ci95": [
+            922.7434081081082,
+            1074.5494675675675
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": false
+      },
+      "no_prediction": {
+        "on_time_fraction": {
+          "treatment": 0.5493027187908165,
+          "comparator": 0.5570178438125641,
+          "paired_delta": -0.007715125021747737,
+          "ci95": [
+            -0.015450436901789173,
+            -0.0003611243693058828
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 0,
+          "losses": 7
+        },
+        "p99_ms": {
+          "treatment": 2559.5000000000005,
+          "comparator": 2521.1000000000004,
+          "paired_delta": 38.40000000000032,
+          "ci95": [
+            -6.199999999999124,
+            87.06250000000038
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 4,
+          "losses": 2
+        },
+        "useful_fraction": {
+          "treatment": 0.40336087931500886,
+          "comparator": 0.4047100834330316,
+          "paired_delta": -0.001349204118022762,
+          "ci95": [
+            -0.0037440353708611544,
+            0.00021352513508073482
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 3,
+          "losses": 4
+        },
+        "aoi_p95_ms": {
+          "treatment": 9352.5,
+          "comparator": 9252.5,
+          "paired_delta": 100.0,
+          "ci95": [
+            -327.5,
+            510.1249999999999
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 0,
+          "losses": 4
+        },
+        "jain": {
+          "treatment": 0.9997902537096103,
+          "comparator": 0.9997661290620973,
+          "paired_delta": 2.4124647513079635e-05,
+          "ci95": [
+            -6.579285984087413e-06,
+            5.661814157221888e-05
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 4,
+          "losses": 1
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1071.6366216216215,
+          "comparator": 1015.9018918918919,
+          "paired_delta": 55.7347297297297,
+          "ci95": [
+            -38.120301351351344,
+            130.8260567567567
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "passes_point_targets": false
+      },
+      "no_bottleneck_actions": {
+        "on_time_fraction": {
+          "treatment": 0.5493027187908165,
+          "comparator": 0.5527677856861593,
+          "paired_delta": -0.003465066895342828,
+          "ci95": [
+            -0.010112854337433861,
+            0.0027663181489029267
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 1,
+          "losses": 5
+        },
+        "p99_ms": {
+          "treatment": 2559.5000000000005,
+          "comparator": 2559.5000000000005,
+          "paired_delta": 0.0,
+          "ci95": [
+            -30.0,
+            30.0
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 8,
+          "losses": 1
+        },
+        "useful_fraction": {
+          "treatment": 0.40336087931500886,
+          "comparator": 0.40241945717377,
+          "paired_delta": 0.0009414221412388957,
+          "ci95": [
+            3.657766241447755e-05,
+            0.0018842914762514434
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 5,
+          "losses": 1
+        },
+        "aoi_p95_ms": {
+          "treatment": 9352.5,
+          "comparator": 9615.0,
+          "paired_delta": -262.5,
+          "ci95": [
+            -575.125,
+            43.81249999999994
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 2,
+          "losses": 5
+        },
+        "jain": {
+          "treatment": 0.9997902537096103,
+          "comparator": 0.9997823215734368,
+          "paired_delta": 7.932136173527393e-06,
+          "ci95": [
+            0.0,
+            2.3173781305374507e-05
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 8,
+          "losses": 0
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1071.6366216216215,
+          "comparator": 714.4972702702703,
+          "paired_delta": 357.1393513513513,
+          "ci95": [
+            322.74545067567567,
+            395.1177972972972
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": false
+      },
+      "no_recovery_score": {
+        "on_time_fraction": {
+          "treatment": 0.5493027187908165,
+          "comparator": 0.5827157782660755,
+          "paired_delta": -0.033413059475258966,
+          "ci95": [
+            -0.04300788348816655,
+            -0.024753538202874948
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 0,
+          "losses": 9
+        },
+        "p99_ms": {
+          "treatment": 2559.5000000000005,
+          "comparator": 2501.1000000000004,
+          "paired_delta": 58.40000000000032,
+          "ci95": [
+            -7.772499999999211,
+            119.83749999999898
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 2,
+          "losses": 2
+        },
+        "useful_fraction": {
+          "treatment": 0.40336087931500886,
+          "comparator": 0.4079403928431666,
+          "paired_delta": -0.0045795135281576915,
+          "ci95": [
+            -0.008584350517562329,
+            -0.0017786216520770904
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 0,
+          "losses": 9
+        },
+        "aoi_p95_ms": {
+          "treatment": 9352.5,
+          "comparator": 8855.0,
+          "paired_delta": 497.5,
+          "ci95": [
+            -71.3125,
+            1042.7499999999998
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "jain": {
+          "treatment": 0.9997902537096103,
+          "comparator": 0.9998019613226596,
+          "paired_delta": -1.1707613049305454e-05,
+          "ci95": [
+            -4.3398594375337326e-05,
+            1.4101379528101972e-05
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 3,
+          "losses": 4
+        },
+        "planning_and_rank_us_per_slot": {
+          "treatment": 1071.6366216216215,
+          "comparator": 710.3761081081082,
+          "paired_delta": 361.2605135135135,
+          "ci95": [
+            283.65348986486487,
+            440.21662432432424
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "passes_point_targets": false
+      }
+    }
+  },
+  "audited_runs": 210,
+  "audit_failures": 0,
+  "duration_s": 156.31597559998045
+}

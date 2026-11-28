@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/*/events_*.csv.gz
+results/local-demo.sqlite3*
+results/staged-demo.sqlite3*
+results/platform-lab.sqlite3*
+
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+results/local-run/

@@ -1,0 +1,3979 @@
+{
+  "audited_runs": 300,
+  "audit_violations": 0,
+  "elapsed_s": 109.66392670001369,
+  "comparisons": {
+    "cpu_only": {
+      "psis": {
+        "on_time_fraction": {
+          "treatment": 0.22964759152357977,
+          "comparator": 0.2085517211566863,
+          "paired_delta": 0.021095870366893487,
+          "ci95": [
+            0.019143043725803593,
+            0.02278309714348231
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5538.0,
+          "comparator": 5380.0,
+          "paired_delta": 157.99999999999955,
+          "ci95": [
+            120.0,
+            200.0
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.40861308516270606,
+          "comparator": 0.408889954306257,
+          "paired_delta": -0.00027686914355092853,
+          "ci95": [
+            -0.0013044350676356341,
+            0.0006608079255734478
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 4,
+          "losses": 4
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1860.0,
+          "comparator": 1880.0,
+          "paired_delta": -20.0,
+          "ci95": [
+            -80.0,
+            30.0
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 2,
+          "losses": 5
+        },
+        "critical_jain": {
+          "treatment": 0.9997774208825926,
+          "comparator": 0.9997758797706644,
+          "paired_delta": 1.5411119282271457e-06,
+          "ci95": [
+            -2.426555404469205e-05,
+            2.8013622022512715e-05
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 3,
+          "losses": 4
+        },
+        "snapshot_jain": {
+          "treatment": 0.988974774984436,
+          "comparator": 0.9889199666506607,
+          "paired_delta": 5.480833377534689e-05,
+          "ci95": [
+            -0.0009668150602150014,
+            0.0011018341317513539
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        },
+        "rank_us_per_slot": {
+          "treatment": 202.8052972972973,
+          "comparator": 129.60516216216217,
+          "paired_delta": 73.20013513513514,
+          "ci95": [
+            65.781575,
+            81.4836527027027
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 344744.4,
+          "comparator": 344850,
+          "paired_delta": -105.6,
+          "ci95": [
+            -445.3625,
+            252.71999999999997
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 3,
+          "losses": 4
+        },
+        "bytes_c1": {
+          "treatment": 117164.8,
+          "comparator": 117613.1,
+          "paired_delta": -448.3,
+          "ci95": [
+            -1547.565,
+            880.6774999999999
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "bytes_c2": {
+          "treatment": 223785.6,
+          "comparator": 223974,
+          "paired_delta": -188.4,
+          "ci95": [
+            -841.15,
+            442.5825
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        }
+      },
+      "cheap": {
+        "on_time_fraction": {
+          "treatment": 0.22964759152357977,
+          "comparator": 0.22735928504537553,
+          "paired_delta": 0.0022883064782042383,
+          "ci95": [
+            0.0010600134960844078,
+            0.0037804896250176415
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 3,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5538.0,
+          "comparator": 5528.5,
+          "paired_delta": 9.499999999999272,
+          "ci95": [
+            -43.205000000003,
+            60.19999999999982
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 4,
+          "losses": 3
+        },
+        "optional_completion": {
+          "treatment": 0.40861308516270606,
+          "comparator": 0.40798348068201745,
+          "paired_delta": 0.0006296044806886336,
+          "ci95": [
+            -2.831838397651941e-06,
+            0.0014680172190215442
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 5,
+          "losses": 1
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1860.0,
+          "comparator": 1850.0,
+          "paired_delta": 10.0,
+          "ci95": [
+            -35.249999999999986,
+            60.0
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 6,
+          "losses": 2
+        },
+        "critical_jain": {
+          "treatment": 0.9997774208825926,
+          "comparator": 0.9997754290241395,
+          "paired_delta": 1.9918584530875806e-06,
+          "ci95": [
+            -1.7338909675402302e-05,
+            2.322223292775371e-05
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 3,
+          "losses": 3
+        },
+        "snapshot_jain": {
+          "treatment": 0.988974774984436,
+          "comparator": 0.987215290903593,
+          "paired_delta": 0.0017594840808430878,
+          "ci95": [
+            -0.0005665752348505922,
+            0.0041751201442050325
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 1,
+          "losses": 3
+        },
+        "rank_us_per_slot": {
+          "treatment": 202.8052972972973,
+          "comparator": 160.36583783783783,
+          "paired_delta": 42.439459459459464,
+          "ci95": [
+            35.90747027027027,
+            48.97538918918919
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 344744.4,
+          "comparator": 344671.5,
+          "paired_delta": 72.9,
+          "ci95": [
+            -484.9875,
+            658.9324999999997
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 3,
+          "losses": 3
+        },
+        "bytes_c1": {
+          "treatment": 117164.8,
+          "comparator": 117958.6,
+          "paired_delta": -793.8,
+          "ci95": [
+            -1914.3174999999999,
+            391.92749999999955
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 1,
+          "losses": 7
+        },
+        "bytes_c2": {
+          "treatment": 223785.6,
+          "comparator": 223482.4,
+          "paired_delta": 303.2,
+          "ci95": [
+            -91.07999999999998,
+            730.7
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 2,
+          "losses": 3
+        }
+      },
+      "edf": {
+        "on_time_fraction": {
+          "treatment": 0.22964759152357977,
+          "comparator": 0.1703659233530856,
+          "paired_delta": 0.059281668170494184,
+          "ci95": [
+            0.04343515047314597,
+            0.07573053413759405
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5538.0,
+          "comparator": 3950.0,
+          "paired_delta": 1587.9999999999995,
+          "ci95": [
+            1420.8499999999992,
+            1802.0999999999992
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.40861308516270606,
+          "comparator": 0.3422481473992855,
+          "paired_delta": 0.06636493776342059,
+          "ci95": [
+            0.045009617176963196,
+            0.08136345558642671
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1860.0,
+          "comparator": 4310.0,
+          "paired_delta": -2450.0,
+          "ci95": [
+            -2590.0,
+            -2284.75
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "critical_jain": {
+          "treatment": 0.9997774208825926,
+          "comparator": 0.9980643767012222,
+          "paired_delta": 0.0017130441813704822,
+          "ci95": [
+            0.0011817415697973012,
+            0.002264164121608981
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.988974774984436,
+          "comparator": 0.8647433727860562,
+          "paired_delta": 0.12423140219837983,
+          "ci95": [
+            0.02999553858021131,
+            0.29274641437526083
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "rank_us_per_slot": {
+          "treatment": 202.8052972972973,
+          "comparator": 91.0085945945946,
+          "paired_delta": 111.7967027027027,
+          "ci95": [
+            108.59436148648649,
+            115.09229527027027
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 344744.4,
+          "comparator": 291132.2,
+          "paired_delta": 53612.2,
+          "ci95": [
+            51394.2525,
+            55678.0925
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 117164.8,
+          "comparator": 328967.8,
+          "paired_delta": -211803,
+          "ci95": [
+            -220587.45249999998,
+            -204074.8575
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "bytes_c2": {
+          "treatment": 223785.6,
+          "comparator": 187549.4,
+          "paired_delta": 36236.2,
+          "ci95": [
+            23756.3075,
+            45869.42
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        }
+      },
+      "edf_transformed": {
+        "on_time_fraction": {
+          "treatment": 0.22964759152357977,
+          "comparator": 0.20550362841815034,
+          "paired_delta": 0.024143963105429423,
+          "ci95": [
+            0.02252623169069018,
+            0.02578214039234089
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5538.0,
+          "comparator": 5451.0,
+          "paired_delta": 86.99999999999928,
+          "ci95": [
+            27.174999999999677,
+            137.5049999999993
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 2,
+          "losses": 1
+        },
+        "optional_completion": {
+          "treatment": 0.40861308516270606,
+          "comparator": 0.4429783665921903,
+          "paired_delta": -0.03436528142948425,
+          "ci95": [
+            -0.041530720128262325,
+            -0.027688892173877926
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1860.0,
+          "comparator": 2055.0,
+          "paired_delta": -195.0,
+          "ci95": [
+            -332.5,
+            -76.18750000000006
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 1,
+          "losses": 9
+        },
+        "critical_jain": {
+          "treatment": 0.9997774208825926,
+          "comparator": 0.9998228964357141,
+          "paired_delta": -4.547555312144347e-05,
+          "ci95": [
+            -7.834424739013357e-05,
+            -1.4644259869357469e-05
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 0,
+          "losses": 8
+        },
+        "snapshot_jain": {
+          "treatment": 0.988974774984436,
+          "comparator": 0.991509488103055,
+          "paired_delta": -0.0025347131186189255,
+          "ci95": [
+            -0.00422632661824523,
+            -0.0007257047614680633
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 0,
+          "losses": 8
+        },
+        "rank_us_per_slot": {
+          "treatment": 202.8052972972973,
+          "comparator": 62.63659459459459,
+          "paired_delta": 140.16870270270272,
+          "ci95": [
+            134.60149932432432,
+            145.9665641891892
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 344744.4,
+          "comparator": 346523.2,
+          "paired_delta": -1778.8,
+          "ci95": [
+            -2140.9300000000003,
+            -1463.8275
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "bytes_c1": {
+          "treatment": 117164.8,
+          "comparator": 115092.3,
+          "paired_delta": 2072.5,
+          "ci95": [
+            249.79500000000002,
+            4010.3599999999997
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "bytes_c2": {
+          "treatment": 223785.6,
+          "comparator": 242930,
+          "paired_delta": -19144.4,
+          "ci95": [
+            -23010.7375,
+            -15555.330000000002
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        }
+      },
+      "cheap_vs_psis": {
+        "on_time_fraction": {
+          "treatment": 0.22735928504537553,
+          "comparator": 0.2085517211566863,
+          "paired_delta": 0.01880756388868925,
+          "ci95": [
+            0.01668232699043143,
+            0.020475174181865268
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 5528.5,
+          "comparator": 5380.0,
+          "paired_delta": 148.50000000000028,
+          "ci95": [
+            89.58000000000042,
+            211.40000000000109
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 2,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.40798348068201745,
+          "comparator": 0.408889954306257,
+          "paired_delta": -0.0009064736242395621,
+          "ci95": [
+            -0.0023451209515876616,
+            0.0004560427058211072
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 2,
+          "losses": 5
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1850.0,
+          "comparator": 1880.0,
+          "paired_delta": -30.0,
+          "ci95": [
+            -120.0,
+            50.0
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "critical_jain": {
+          "treatment": 0.9997754290241395,
+          "comparator": 0.9997758797706644,
+          "paired_delta": -4.507465248604348e-07,
+          "ci95": [
+            -2.7629734945257e-05,
+            2.3320440889210974e-05
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 1,
+          "losses": 4
+        },
+        "snapshot_jain": {
+          "treatment": 0.987215290903593,
+          "comparator": 0.9889199666506607,
+          "paired_delta": -0.001704675747067741,
+          "ci95": [
+            -0.0045203058723556535,
+            0.0014112632889476569
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "rank_us_per_slot": {
+          "treatment": 160.36583783783783,
+          "comparator": 129.60516216216217,
+          "paired_delta": 30.760675675675678,
+          "ci95": [
+            19.956157432432445,
+            42.01078513513513
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 344671.5,
+          "comparator": 344850,
+          "paired_delta": -178.5,
+          "ci95": [
+            -611.0775,
+            347.0149999999999
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 1,
+          "losses": 6
+        },
+        "bytes_c1": {
+          "treatment": 117958.6,
+          "comparator": 117613.1,
+          "paired_delta": 345.5,
+          "ci95": [
+            -1567.6699999999998,
+            2253.8974999999996
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "bytes_c2": {
+          "treatment": 223482.4,
+          "comparator": 223974,
+          "paired_delta": -491.6,
+          "ci95": [
+            -1386.08,
+            329.5249999999994
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        }
+      }
+    },
+    "wire_only": {
+      "psis": {
+        "on_time_fraction": {
+          "treatment": 0.5165998338756949,
+          "comparator": 0.5045246916910829,
+          "paired_delta": 0.012075142184611976,
+          "ci95": [
+            0.006845392089634376,
+            0.01793034547913373
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 1,
+          "losses": 1
+        },
+        "p99_ms": {
+          "treatment": 2930.5999999999995,
+          "comparator": 2889.8,
+          "paired_delta": 40.79999999999927,
+          "ci95": [
+            1.297499999999903,
+            78.20499999999936
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 2,
+          "losses": 2
+        },
+        "optional_completion": {
+          "treatment": 0.38678853405469965,
+          "comparator": 0.3878182693158007,
+          "paired_delta": -0.0010297352611010834,
+          "ci95": [
+            -0.0027273951086186216,
+            0.0005455031357525745
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 1,
+          "losses": 5
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 13227.5,
+          "comparator": 13552.5,
+          "paired_delta": -325.0,
+          "ci95": [
+            -892.625,
+            200.1249999999999
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 0,
+          "losses": 8
+        },
+        "critical_jain": {
+          "treatment": 0.9997166691284421,
+          "comparator": 0.9996939138712053,
+          "paired_delta": 2.275525723676175e-05,
+          "ci95": [
+            -7.07183246284726e-05,
+            0.0001608160214339287
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 1,
+          "losses": 4
+        },
+        "snapshot_jain": {
+          "treatment": 0.9737993072296739,
+          "comparator": 0.9673576916180502,
+          "paired_delta": 0.006441615611623719,
+          "ci95": [
+            0.00017788393192148485,
+            0.01241954209176346
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "rank_us_per_slot": {
+          "treatment": 197.12813513513515,
+          "comparator": 132.71337837837837,
+          "paired_delta": 64.41475675675676,
+          "ci95": [
+            56.04555945945946,
+            71.48860472972973
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 344217.2,
+          "comparator": 343595.5,
+          "paired_delta": 621.7,
+          "ci95": [
+            179.88,
+            1070.945
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 1,
+          "losses": 2
+        },
+        "bytes_c1": {
+          "treatment": 49681.2,
+          "comparator": 49914.3,
+          "paired_delta": -233.1,
+          "ci95": [
+            -1326.935,
+            707.1174999999994
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        },
+        "bytes_c2": {
+          "treatment": 211346.2,
+          "comparator": 211890.1,
+          "paired_delta": -543.9,
+          "ci95": [
+            -1489.8825,
+            304.40249999999986
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        }
+      },
+      "cheap": {
+        "on_time_fraction": {
+          "treatment": 0.5165998338756949,
+          "comparator": 0.517493771037667,
+          "paired_delta": -0.0008939371619721803,
+          "ci95": [
+            -0.006439173951415471,
+            0.004945887085208313
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "p99_ms": {
+          "treatment": 2930.5999999999995,
+          "comparator": 2908.7,
+          "paired_delta": 21.89999999999941,
+          "ci95": [
+            0.9474999999997352,
+            42.59999999999991
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 5,
+          "losses": 1
+        },
+        "optional_completion": {
+          "treatment": 0.38678853405469965,
+          "comparator": 0.3877446042380482,
+          "paired_delta": -0.0009560701833485508,
+          "ci95": [
+            -0.0018084255205720566,
+            -0.0002074337143654903
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 4,
+          "losses": 5
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 13227.5,
+          "comparator": 13292.5,
+          "paired_delta": -65.0,
+          "ci95": [
+            -406.3125,
+            302.7499999999998
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 1,
+          "losses": 6
+        },
+        "critical_jain": {
+          "treatment": 0.9997166691284421,
+          "comparator": 0.9996947329462954,
+          "paired_delta": 2.1936182146764517e-05,
+          "ci95": [
+            -2.7612044674996947e-05,
+            7.850388509256123e-05
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 2,
+          "losses": 3
+        },
+        "snapshot_jain": {
+          "treatment": 0.9737993072296739,
+          "comparator": 0.96898058329819,
+          "paired_delta": 0.0048187239314837925,
+          "ci95": [
+            -0.003510798316388049,
+            0.013801176661308926
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "rank_us_per_slot": {
+          "treatment": 197.12813513513515,
+          "comparator": 158.42127027027027,
+          "paired_delta": 38.706864864864876,
+          "ci95": [
+            31.936208108108126,
+            44.27137567567568
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 344217.2,
+          "comparator": 343766.9,
+          "paired_delta": 450.3,
+          "ci95": [
+            -15.549999999999986,
+            940.3374999999999
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 2,
+          "losses": 3
+        },
+        "bytes_c1": {
+          "treatment": 49681.2,
+          "comparator": 50129.4,
+          "paired_delta": -448.2,
+          "ci95": [
+            -1346.2775,
+            344.00749999999977
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "bytes_c2": {
+          "treatment": 211346.2,
+          "comparator": 211927.6,
+          "paired_delta": -581.4,
+          "ci95": [
+            -1186.0774999999999,
+            -92.86000000000003
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 1,
+          "losses": 5
+        }
+      },
+      "edf": {
+        "on_time_fraction": {
+          "treatment": 0.5165998338756949,
+          "comparator": 0.07802471359022768,
+          "paired_delta": 0.4385751202854672,
+          "ci95": [
+            0.40983838806641815,
+            0.4717411218998947
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 2930.5999999999995,
+          "comparator": 3321.0999999999995,
+          "paired_delta": -390.5000000000001,
+          "ci95": [
+            -517.0900000000001,
+            -272.5424999999994
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "optional_completion": {
+          "treatment": 0.38678853405469965,
+          "comparator": 0.02577707190451241,
+          "paired_delta": 0.36101146215018726,
+          "ci95": [
+            0.3543039130217706,
+            0.36717951631419815
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 13227.5,
+          "comparator": 4372.5,
+          "paired_delta": 8855.0,
+          "ci95": [
+            7768.0625,
+            9955.875
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 0.9997166691284421,
+          "comparator": 0.9977246977432931,
+          "paired_delta": 0.0019919713851490385,
+          "ci95": [
+            0.001012034452598551,
+            0.002879721336584086
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "snapshot_jain": {
+          "treatment": 0.9792320887621546,
+          "comparator": 0.18721652261975877,
+          "paired_delta": 0.7920155661423958,
+          "ci95": [
+            0.6703050004636254,
+            0.856776026376326
+          ],
+          "seeds": 4,
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 197.12813513513515,
+          "comparator": 101.93316216216216,
+          "paired_delta": 95.19497297297298,
+          "ci95": [
+            87.72392702702703,
+            101.91074527027027
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 344217.2,
+          "comparator": 288837.4,
+          "paired_delta": 55379.8,
+          "ci95": [
+            51679.6325,
+            58880.335
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 49681.2,
+          "comparator": 309871.6,
+          "paired_delta": -260190.4,
+          "ci95": [
+            -267755.61,
+            -252971.8425
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "bytes_c2": {
+          "treatment": 211346.2,
+          "comparator": 12799.4,
+          "paired_delta": 198546.8,
+          "ci95": [
+            191346.945,
+            205609.065
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "edf_transformed": {
+        "on_time_fraction": {
+          "treatment": 0.5165998338756949,
+          "comparator": 0.40505771695116466,
+          "paired_delta": 0.1115421169245302,
+          "ci95": [
+            0.08572894928080176,
+            0.13775357644573236
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 2930.5999999999995,
+          "comparator": 2934.3999999999996,
+          "paired_delta": -3.7999999999999545,
+          "ci95": [
+            -100.27749999999759,
+            74.75249999999909
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 1,
+          "losses": 4
+        },
+        "optional_completion": {
+          "treatment": 0.38678853405469965,
+          "comparator": 0.39189142401732335,
+          "paired_delta": -0.005102889962623702,
+          "ci95": [
+            -0.009859205442716422,
+            -0.0013755453508544218
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 1,
+          "losses": 6
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 13227.5,
+          "comparator": 15582.5,
+          "paired_delta": -2355.0,
+          "ci95": [
+            -2987.5,
+            -1653.1875000000005
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "critical_jain": {
+          "treatment": 0.9997166691284421,
+          "comparator": 0.9998127421613546,
+          "paired_delta": -9.607303291246927e-05,
+          "ci95": [
+            -0.00029482766432171374,
+            2.685274997601405e-05
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "snapshot_jain": {
+          "treatment": 0.9737993072296739,
+          "comparator": 0.9582335477614026,
+          "paired_delta": 0.015565759468271346,
+          "ci95": [
+            0.002520344835532802,
+            0.029748403827791384
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "rank_us_per_slot": {
+          "treatment": 197.12813513513515,
+          "comparator": 74.09708108108109,
+          "paired_delta": 123.03105405405407,
+          "ci95": [
+            112.37068986486487,
+            131.97609662162162
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 344217.2,
+          "comparator": 347052.4,
+          "paired_delta": -2835.2,
+          "ci95": [
+            -4354.8975,
+            -1518.490000000001
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 0,
+          "losses": 9
+        },
+        "bytes_c1": {
+          "treatment": 49681.2,
+          "comparator": 45699.8,
+          "paired_delta": 3981.4,
+          "ci95": [
+            1993.71,
+            6064.8949999999995
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "bytes_c2": {
+          "treatment": 211346.2,
+          "comparator": 213927.3,
+          "paired_delta": -2581.1,
+          "ci95": [
+            -4778.7,
+            -476.0600000000012
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 0,
+          "losses": 8
+        }
+      },
+      "cheap_vs_psis": {
+        "on_time_fraction": {
+          "treatment": 0.517493771037667,
+          "comparator": 0.5045246916910829,
+          "paired_delta": 0.012969079346584155,
+          "ci95": [
+            0.006774865419408111,
+            0.01952833590982648
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 1,
+          "losses": 1
+        },
+        "p99_ms": {
+          "treatment": 2908.7,
+          "comparator": 2889.8,
+          "paired_delta": 18.899999999999864,
+          "ci95": [
+            -15.577500000000127,
+            52.700000000000415
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 3,
+          "losses": 2
+        },
+        "optional_completion": {
+          "treatment": 0.3877446042380482,
+          "comparator": 0.3878182693158007,
+          "paired_delta": -7.366507775253273e-05,
+          "ci95": [
+            -0.0012480894312258762,
+            0.001091854593974442
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 1,
+          "losses": 4
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 13292.5,
+          "comparator": 13552.5,
+          "paired_delta": -260.0,
+          "ci95": [
+            -855.125,
+            366.37499999999875
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 1,
+          "losses": 7
+        },
+        "critical_jain": {
+          "treatment": 0.9996947329462954,
+          "comparator": 0.9996939138712053,
+          "paired_delta": 8.190750899972343e-07,
+          "ci95": [
+            -6.978815875527872e-05,
+            9.490585370243913e-05
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 1,
+          "losses": 4
+        },
+        "snapshot_jain": {
+          "treatment": 0.96898058329819,
+          "comparator": 0.9673576916180502,
+          "paired_delta": 0.0016228916801399262,
+          "ci95": [
+            -0.005267022172280914,
+            0.0076138346095271335
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "rank_us_per_slot": {
+          "treatment": 158.42127027027027,
+          "comparator": 132.71337837837837,
+          "paired_delta": 25.707891891891883,
+          "ci95": [
+            22.090443243243236,
+            28.268610810810806
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 343766.9,
+          "comparator": 343595.5,
+          "paired_delta": 171.4,
+          "ci95": [
+            -602.1925,
+            932.9649999999996
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 1,
+          "losses": 4
+        },
+        "bytes_c1": {
+          "treatment": 50129.4,
+          "comparator": 49914.3,
+          "paired_delta": 215.1,
+          "ci95": [
+            -930.6574999999999,
+            1135.4274999999998
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 0,
+          "losses": 4
+        },
+        "bytes_c2": {
+          "treatment": 211927.6,
+          "comparator": 211890.1,
+          "paired_delta": 37.5,
+          "ci95": [
+            -531.1875,
+            627.5274999999996
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 0,
+          "losses": 4
+        }
+      }
+    },
+    "mixed": {
+      "psis": {
+        "on_time_fraction": {
+          "treatment": 0.6936266575331035,
+          "comparator": 0.6807431278373334,
+          "paired_delta": 0.012883529695770123,
+          "ci95": [
+            0.0014487127245977937,
+            0.024982225424980756
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 0,
+          "losses": 4
+        },
+        "p99_ms": {
+          "treatment": 2300.1,
+          "comparator": 2268.5,
+          "paired_delta": 31.59999999999968,
+          "ci95": [
+            -12.887500000000351,
+            70.09999999999991
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 4,
+          "losses": 1
+        },
+        "optional_completion": {
+          "treatment": 0.44035173185451315,
+          "comparator": 0.44066540393576453,
+          "paired_delta": -0.0003136720812513871,
+          "ci95": [
+            -0.003196840105724992,
+            0.002320054958972981
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6707.5,
+          "comparator": 6332.5,
+          "paired_delta": 375.0,
+          "ci95": [
+            -225.25,
+            958.9374999999998
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 1,
+          "losses": 3
+        },
+        "critical_jain": {
+          "treatment": 0.9998977766393558,
+          "comparator": 0.9998986583528163,
+          "paired_delta": -8.817134606764476e-07,
+          "ci95": [
+            -7.305817372105228e-06,
+            6.1996443911391214e-06
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 7,
+          "losses": 2
+        },
+        "snapshot_jain": {
+          "treatment": 0.9805056555860975,
+          "comparator": 0.9829791377593233,
+          "paired_delta": -0.0024734821732258273,
+          "ci95": [
+            -0.00930708392063854,
+            0.0025127322286603504
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "rank_us_per_slot": {
+          "treatment": 174.93718918918918,
+          "comparator": 118.91343243243243,
+          "paired_delta": 56.02375675675676,
+          "ci95": [
+            49.414658783783786,
+            62.00485945945946
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 349612.3,
+          "comparator": 349815.7,
+          "paired_delta": -203.4,
+          "ci95": [
+            -527.155,
+            81.8
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 7,
+          "losses": 2
+        },
+        "bytes_c1": {
+          "treatment": 73749.6,
+          "comparator": 73293.3,
+          "paired_delta": 456.3,
+          "ci95": [
+            -572.13,
+            1463.1024999999997
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "bytes_c2": {
+          "treatment": 239602.1,
+          "comparator": 240025.6,
+          "paired_delta": -423.5,
+          "ci95": [
+            -1963.5324999999998,
+            964.7299999999996
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        }
+      },
+      "cheap": {
+        "on_time_fraction": {
+          "treatment": 0.6936266575331035,
+          "comparator": 0.690843147856583,
+          "paired_delta": 0.0027835096765205015,
+          "ci95": [
+            -0.004616060938191025,
+            0.009579681462841947
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 1,
+          "losses": 3
+        },
+        "p99_ms": {
+          "treatment": 2300.1,
+          "comparator": 2317.3,
+          "paired_delta": -17.200000000000273,
+          "ci95": [
+            -49.652500000000316,
+            20.09999999999991
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 6,
+          "losses": 3
+        },
+        "optional_completion": {
+          "treatment": 0.44035173185451315,
+          "comparator": 0.4404211829605953,
+          "paired_delta": -6.945110608218008e-05,
+          "ci95": [
+            -0.0023980808433847153,
+            0.001922701911626751
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 2,
+          "losses": 3
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6707.5,
+          "comparator": 6642.5,
+          "paired_delta": 65.0,
+          "ci95": [
+            -310.25,
+            431.43749999999983
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 1,
+          "losses": 4
+        },
+        "critical_jain": {
+          "treatment": 0.9998977766393558,
+          "comparator": 0.9998892379298713,
+          "paired_delta": 8.538709484451346e-06,
+          "ci95": [
+            1.6352056915192037e-06,
+            1.8426116522153867e-05
+          ],
+          "seeds": 10,
+          "wins": 3,
+          "ties": 7,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9805056555860975,
+          "comparator": 0.9828451919929738,
+          "paired_delta": -0.0023395364068763526,
+          "ci95": [
+            -0.010748182099615224,
+            0.004102830584265784
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        },
+        "rank_us_per_slot": {
+          "treatment": 174.93718918918918,
+          "comparator": 138.08281081081083,
+          "paired_delta": 36.854378378378385,
+          "ci95": [
+            30.130487837837848,
+            43.12199527027027
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 349612.3,
+          "comparator": 349659.6,
+          "paired_delta": -47.3,
+          "ci95": [
+            -348.2,
+            158.6
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 7,
+          "losses": 2
+        },
+        "bytes_c1": {
+          "treatment": 73749.6,
+          "comparator": 74079.9,
+          "paired_delta": -330.3,
+          "ci95": [
+            -1189.78,
+            356.31499999999977
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        },
+        "bytes_c2": {
+          "treatment": 239602.1,
+          "comparator": 239683,
+          "paired_delta": -80.9,
+          "ci95": [
+            -1397.2725,
+            1048.6774999999996
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        }
+      },
+      "edf": {
+        "on_time_fraction": {
+          "treatment": 0.6936266575331035,
+          "comparator": 0.15087209704659846,
+          "paired_delta": 0.542754560486505,
+          "ci95": [
+            0.515099484109289,
+            0.5692533406895897
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 2300.1,
+          "comparator": 3168.2,
+          "paired_delta": -868.1,
+          "ci95": [
+            -955.0575000000005,
+            -778.6424999999996
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "optional_completion": {
+          "treatment": 0.44035173185451315,
+          "comparator": 0.10101127258120815,
+          "paired_delta": 0.339340459273305,
+          "ci95": [
+            0.33162937362483597,
+            0.34850894259762927
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6707.5,
+          "comparator": 4040.0,
+          "paired_delta": 2667.5,
+          "ci95": [
+            1826.1875,
+            3819.562499999999
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 0.9998977766393558,
+          "comparator": 0.9982588357372959,
+          "paired_delta": 0.0016389409020598155,
+          "ci95": [
+            0.0010457578986658215,
+            0.0022262297039838184
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9812615397740746,
+          "comparator": 0.2625877607844388,
+          "paired_delta": 0.7186737789896358,
+          "ci95": [
+            0.5430646434906855,
+            0.8355039166366918
+          ],
+          "seeds": 7,
+          "wins": 7,
+          "ties": 0,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 174.93718918918918,
+          "comparator": 100.14445945945945,
+          "paired_delta": 74.79272972972973,
+          "ci95": [
+            62.406708783783785,
+            83.99938918918919
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 349612.3,
+          "comparator": 299960,
+          "paired_delta": 49652.3,
+          "ci95": [
+            47247.840000000004,
+            52248.4625
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 73749.6,
+          "comparator": 334364.3,
+          "paired_delta": -260614.7,
+          "ci95": [
+            -268949.495,
+            -254269.6975
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "bytes_c2": {
+          "treatment": 239602.1,
+          "comparator": 49125.5,
+          "paired_delta": 190476.6,
+          "ci95": [
+            184609.83,
+            197704.7425
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "edf_transformed": {
+        "on_time_fraction": {
+          "treatment": 0.6936266575331035,
+          "comparator": 0.6281333866766684,
+          "paired_delta": 0.06549327085643511,
+          "ci95": [
+            0.051668301441161996,
+            0.07749189833942154
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 2300.1,
+          "comparator": 2258.8,
+          "paired_delta": 41.299999999999955,
+          "ci95": [
+            -75.04499999999888,
+            134.34999999999883
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 2,
+          "losses": 2
+        },
+        "optional_completion": {
+          "treatment": 0.44035173185451315,
+          "comparator": 0.46047992422966894,
+          "paired_delta": -0.020128192375155795,
+          "ci95": [
+            -0.024940165434878234,
+            -0.015375287933155126
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6707.5,
+          "comparator": 8420.0,
+          "paired_delta": -1712.5,
+          "ci95": [
+            -2242.625,
+            -1145.9375000000002
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "critical_jain": {
+          "treatment": 0.9998977766393558,
+          "comparator": 0.9999061529799136,
+          "paired_delta": -8.376340557869622e-06,
+          "ci95": [
+            -3.090265388835445e-05,
+            9.654589235209005e-06
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 5,
+          "losses": 3
+        },
+        "snapshot_jain": {
+          "treatment": 0.9805056555860975,
+          "comparator": 0.9802381582452602,
+          "paired_delta": 0.00026749734083726385,
+          "ci95": [
+            -0.004962142876584229,
+            0.00589106583975758
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 0,
+          "losses": 4
+        },
+        "rank_us_per_slot": {
+          "treatment": 174.93718918918918,
+          "comparator": 60.727783783783785,
+          "paired_delta": 114.20940540540542,
+          "ci95": [
+            108.27264256756757,
+            119.82630608108109
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 349612.3,
+          "comparator": 350408.9,
+          "paired_delta": -796.6,
+          "ci95": [
+            -1856.115,
+            23.332499999999655
+          ],
+          "seeds": 10,
+          "wins": 1,
+          "ties": 5,
+          "losses": 4
+        },
+        "bytes_c1": {
+          "treatment": 73749.6,
+          "comparator": 70536.4,
+          "paired_delta": 3213.2,
+          "ci95": [
+            1290.7649999999999,
+            5063.317499999998
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "bytes_c2": {
+          "treatment": 239602.1,
+          "comparator": 250503.8,
+          "paired_delta": -10901.7,
+          "ci95": [
+            -13727.76,
+            -8362.725
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        }
+      },
+      "cheap_vs_psis": {
+        "on_time_fraction": {
+          "treatment": 0.690843147856583,
+          "comparator": 0.6807431278373334,
+          "paired_delta": 0.010100020019249622,
+          "ci95": [
+            -0.0015035726431258396,
+            0.022611954362785104
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 0,
+          "losses": 4
+        },
+        "p99_ms": {
+          "treatment": 2317.3,
+          "comparator": 2268.5,
+          "paired_delta": 48.799999999999955,
+          "ci95": [
+            -8.500000000000227,
+            100.36750000000025
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 4,
+          "losses": 1
+        },
+        "optional_completion": {
+          "treatment": 0.4404211829605953,
+          "comparator": 0.44066540393576453,
+          "paired_delta": -0.00024422097516920707,
+          "ci95": [
+            -0.002707816348718258,
+            0.0021860233746415045
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 1,
+          "losses": 5
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6642.5,
+          "comparator": 6332.5,
+          "paired_delta": 310.0,
+          "ci95": [
+            -23.812499999999996,
+            707.5
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 1,
+          "losses": 3
+        },
+        "critical_jain": {
+          "treatment": 0.9998892379298713,
+          "comparator": 0.9998986583528163,
+          "paired_delta": -9.420422945127793e-06,
+          "ci95": [
+            -2.393706329318901e-05,
+            -5.268970795779815e-07
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 7,
+          "losses": 3
+        },
+        "snapshot_jain": {
+          "treatment": 0.9828451919929738,
+          "comparator": 0.9829791377593233,
+          "paired_delta": -0.00013394576634947474,
+          "ci95": [
+            -0.005028452144603689,
+            0.0036614390974823675
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "rank_us_per_slot": {
+          "treatment": 138.08281081081083,
+          "comparator": 118.91343243243243,
+          "paired_delta": 19.16937837837838,
+          "ci95": [
+            13.240435810810812,
+            24.067529729729724
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 349659.6,
+          "comparator": 349815.7,
+          "paired_delta": -156.1,
+          "ci95": [
+            -602.3824999999999,
+            138.5
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 7,
+          "losses": 1
+        },
+        "bytes_c1": {
+          "treatment": 74079.9,
+          "comparator": 73293.3,
+          "paired_delta": 786.6,
+          "ci95": [
+            -79.95999999999998,
+            1525.0849999999998
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "bytes_c2": {
+          "treatment": 239683,
+          "comparator": 240025.6,
+          "paired_delta": -342.6,
+          "ci95": [
+            -1550.5575,
+            873.765
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        }
+      }
+    },
+    "flash": {
+      "psis": {
+        "on_time_fraction": {
+          "treatment": 0.5076500684514338,
+          "comparator": 0.5076500684514338,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 2714.5000000000005,
+          "comparator": 2714.5000000000005,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.426513868596348,
+          "comparator": 0.426513868596348,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6075.0,
+          "comparator": 6075.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 0.9973718237104129,
+          "comparator": 0.9973718237104129,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9916164846243221,
+          "comparator": 0.9916164846243221,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 68.9842972972973,
+          "comparator": 62.930864864864866,
+          "paired_delta": 6.053432432432431,
+          "ci95": [
+            -1.0139858108108113,
+            11.921429729729725
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "bytes_c0": {
+          "treatment": 320832.8,
+          "comparator": 320832.8,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 93489.1,
+          "comparator": 93489.1,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c2": {
+          "treatment": 293870.3,
+          "comparator": 293870.3,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      },
+      "cheap": {
+        "on_time_fraction": {
+          "treatment": 0.5076500684514338,
+          "comparator": 0.5076500684514338,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 2714.5000000000005,
+          "comparator": 2714.5000000000005,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.426513868596348,
+          "comparator": 0.426513868596348,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6075.0,
+          "comparator": 6075.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 0.9973718237104129,
+          "comparator": 0.9973718237104129,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9916164846243221,
+          "comparator": 0.9916164846243221,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 68.9842972972973,
+          "comparator": 71.60313513513513,
+          "paired_delta": -2.6188378378378387,
+          "ci95": [
+            -6.219850675675674,
+            0.4165432432432422
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "bytes_c0": {
+          "treatment": 320832.8,
+          "comparator": 320832.8,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 93489.1,
+          "comparator": 93489.1,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c2": {
+          "treatment": 293870.3,
+          "comparator": 293870.3,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      },
+      "edf": {
+        "on_time_fraction": {
+          "treatment": 0.5076500684514338,
+          "comparator": 0.44400139352209106,
+          "paired_delta": 0.06364867492934267,
+          "ci95": [
+            0.0574672576421232,
+            0.06983861492507915
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 2714.5000000000005,
+          "comparator": 2967.1000000000004,
+          "paired_delta": -252.5999999999999,
+          "ci95": [
+            -315.1999999999998,
+            -183.9774999999998
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "optional_completion": {
+          "treatment": 0.426513868596348,
+          "comparator": 0.3724869036405475,
+          "paired_delta": 0.05402696495580055,
+          "ci95": [
+            0.04715358459578505,
+            0.059569372643378714
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6075.0,
+          "comparator": 3885.0,
+          "paired_delta": 2190.0,
+          "ci95": [
+            1968.5625,
+            2377.5
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 0.9973718237104129,
+          "comparator": 0.9963156668270756,
+          "paired_delta": 0.0010561568833372225,
+          "ci95": [
+            4.5689622612296886e-05,
+            0.002033922466693702
+          ],
+          "seeds": 10,
+          "wins": 7,
+          "ties": 0,
+          "losses": 3
+        },
+        "snapshot_jain": {
+          "treatment": 0.9916164846243221,
+          "comparator": 0.9882701367773934,
+          "paired_delta": 0.0033463478469286214,
+          "ci95": [
+            0.001256228686334818,
+            0.005481345720544446
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "rank_us_per_slot": {
+          "treatment": 68.9842972972973,
+          "comparator": 49.28978378378378,
+          "paired_delta": 19.69451351351351,
+          "ci95": [
+            15.537397972972972,
+            24.410487162162156
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 320832.8,
+          "comparator": 296236.3,
+          "paired_delta": 24596.5,
+          "ci95": [
+            22329.649999999998,
+            27013.1625
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 93489.1,
+          "comparator": 376599.8,
+          "paired_delta": -283110.7,
+          "ci95": [
+            -291108.81,
+            -274776.8975
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "bytes_c2": {
+          "treatment": 293870.3,
+          "comparator": 255987.8,
+          "paired_delta": 37882.5,
+          "ci95": [
+            32849.8325,
+            41460.155
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "edf_transformed": {
+        "on_time_fraction": {
+          "treatment": 0.5076500684514338,
+          "comparator": 0.5086314877248086,
+          "paired_delta": -0.0009814192733748172,
+          "ci95": [
+            -0.0027616701627812654,
+            0.0006849693965073839
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 4,
+          "losses": 4
+        },
+        "p99_ms": {
+          "treatment": 2714.5000000000005,
+          "comparator": 2800.0,
+          "paired_delta": -85.49999999999955,
+          "ci95": [
+            -150.0,
+            -20.0
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 2,
+          "losses": 6
+        },
+        "optional_completion": {
+          "treatment": 0.426513868596348,
+          "comparator": 0.45032517487282525,
+          "paired_delta": -0.02381130627647725,
+          "ci95": [
+            -0.026952249102497605,
+            -0.02092911286707584
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6075.0,
+          "comparator": 6205.0,
+          "paired_delta": -130.0,
+          "ci95": [
+            -252.75,
+            -16.187500000000057
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 2,
+          "losses": 6
+        },
+        "critical_jain": {
+          "treatment": 0.9973718237104129,
+          "comparator": 0.9966084517489486,
+          "paired_delta": 0.0007633719614642875,
+          "ci95": [
+            0.00033526007637253274,
+            0.0012863696959644804
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "snapshot_jain": {
+          "treatment": 0.9916164846243221,
+          "comparator": 0.9914741341387326,
+          "paired_delta": 0.00014235048558942643,
+          "ci95": [
+            -0.00029337086510880154,
+            0.0005150900187047266
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        },
+        "rank_us_per_slot": {
+          "treatment": 68.9842972972973,
+          "comparator": 28.299783783783784,
+          "paired_delta": 40.684513513513515,
+          "ci95": [
+            37.14575878378379,
+            44.129533783783785
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 320832.8,
+          "comparator": 311778.9,
+          "paired_delta": 9053.9,
+          "ci95": [
+            7600.065,
+            10605.01
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 93489.1,
+          "comparator": 93212.9,
+          "paired_delta": 276.2,
+          "ci95": [
+            -326.235,
+            939.3
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 0,
+          "losses": 4
+        },
+        "bytes_c2": {
+          "treatment": 293870.3,
+          "comparator": 310227.9,
+          "paired_delta": -16357.6,
+          "ci95": [
+            -18721.6025,
+            -13976.8875
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        }
+      },
+      "cheap_vs_psis": {
+        "on_time_fraction": {
+          "treatment": 0.5076500684514338,
+          "comparator": 0.5076500684514338,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 2714.5000000000005,
+          "comparator": 2714.5000000000005,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.426513868596348,
+          "comparator": 0.426513868596348,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 6075.0,
+          "comparator": 6075.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 0.9973718237104129,
+          "comparator": 0.9973718237104129,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9916164846243221,
+          "comparator": 0.9916164846243221,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 71.60313513513513,
+          "comparator": 62.930864864864866,
+          "paired_delta": 8.67227027027027,
+          "ci95": [
+            0.2893135135135089,
+            15.186246621621622
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "bytes_c0": {
+          "treatment": 320832.8,
+          "comparator": 320832.8,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 93489.1,
+          "comparator": 93489.1,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c2": {
+          "treatment": 293870.3,
+          "comparator": 293870.3,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      }
+    },
+    "unstructured_shift": {
+      "psis": {
+        "on_time_fraction": {
+          "treatment": 0.998798082669918,
+          "comparator": 0.998798082669918,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 986.4999999999998,
+          "comparator": 986.4999999999998,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.5912332138848114,
+          "comparator": 0.5912332138848114,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 2010.0,
+          "comparator": 2010.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9953409623672625,
+          "comparator": 0.9953409623672625,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 80.95337837837837,
+          "comparator": 68.42624324324325,
+          "paired_delta": 12.527135135135127,
+          "ci95": [
+            5.566197297297289,
+            20.827310810810804
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "bytes_c0": {
+          "treatment": 328523.5,
+          "comparator": 328523.5,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 103809.7,
+          "comparator": 103809.7,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c2": {
+          "treatment": 324168.2,
+          "comparator": 324168.2,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      },
+      "cheap": {
+        "on_time_fraction": {
+          "treatment": 0.998798082669918,
+          "comparator": 0.998798082669918,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 986.4999999999998,
+          "comparator": 986.4999999999998,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.5912332138848114,
+          "comparator": 0.5912332138848114,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 2010.0,
+          "comparator": 2010.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9953409623672625,
+          "comparator": 0.9953409623672625,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 80.95337837837837,
+          "comparator": 80.9144054054054,
+          "paired_delta": 0.03897297297296944,
+          "ci95": [
+            -6.4983945945946,
+            7.997355405405403
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 0,
+          "losses": 6
+        },
+        "bytes_c0": {
+          "treatment": 328523.5,
+          "comparator": 328523.5,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 103809.7,
+          "comparator": 103809.7,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c2": {
+          "treatment": 324168.2,
+          "comparator": 324168.2,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      },
+      "edf": {
+        "on_time_fraction": {
+          "treatment": 0.998798082669918,
+          "comparator": 0.76248364387083,
+          "paired_delta": 0.23631443879908795,
+          "ci95": [
+            0.21324315630993362,
+            0.2670287110275923
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 986.4999999999998,
+          "comparator": 1680.0,
+          "paired_delta": -693.5000000000002,
+          "ci95": [
+            -851.9225000000001,
+            -550.9075000000009
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "optional_completion": {
+          "treatment": 0.5912332138848114,
+          "comparator": 0.3862160702183087,
+          "paired_delta": 0.20501714366650273,
+          "ci95": [
+            0.18975019200184515,
+            0.21906586173252549
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 2010.0,
+          "comparator": 2060.0,
+          "paired_delta": -50.0,
+          "ci95": [
+            -170.0,
+            70.0
+          ],
+          "seeds": 10,
+          "wins": 2,
+          "ties": 3,
+          "losses": 5
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 0.9989751200223187,
+          "paired_delta": 0.0010248799776813033,
+          "ci95": [
+            0.0006990935598632475,
+            0.0013373263229800952
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9953409623672625,
+          "comparator": 0.9837625309288122,
+          "paired_delta": 0.011578431438450387,
+          "ci95": [
+            0.006784268717077399,
+            0.01688674642619359
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 80.95337837837837,
+          "comparator": 76.29586486486487,
+          "paired_delta": 4.657513513513514,
+          "ci95": [
+            -1.3408905405405402,
+            10.662512162162159
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 0,
+          "losses": 4
+        },
+        "bytes_c0": {
+          "treatment": 328523.5,
+          "comparator": 300532.6,
+          "paired_delta": 27990.9,
+          "ci95": [
+            24459.0675,
+            31265.37
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 103809.7,
+          "comparator": 425564,
+          "paired_delta": -321754.3,
+          "ci95": [
+            -328971.41,
+            -314820.0225
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "bytes_c2": {
+          "treatment": 324168.2,
+          "comparator": 210292.2,
+          "paired_delta": 113876,
+          "ci95": [
+            104437.9375,
+            122473.47
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "edf_transformed": {
+        "on_time_fraction": {
+          "treatment": 0.998798082669918,
+          "comparator": 0.9993150684931507,
+          "paired_delta": -0.0005169858232326851,
+          "ci95": [
+            -0.0012084917162733966,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 8,
+          "losses": 2
+        },
+        "p99_ms": {
+          "treatment": 986.4999999999998,
+          "comparator": 952.3000000000002,
+          "paired_delta": 34.19999999999959,
+          "ci95": [
+            10.522499999999527,
+            61.89999999999941
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 5,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.5912332138848114,
+          "comparator": 0.6190306665556965,
+          "paired_delta": -0.02779745267088507,
+          "ci95": [
+            -0.04030449385420833,
+            -0.016276497693173263
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 2010.0,
+          "comparator": 2472.5,
+          "paired_delta": -462.5,
+          "ci95": [
+            -550.0,
+            -362.5
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9953409623672625,
+          "comparator": 0.994342138879488,
+          "paired_delta": 0.0009988234877745916,
+          "ci95": [
+            -0.0007334063930984894,
+            0.002470265712991328
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 0,
+          "losses": 4
+        },
+        "rank_us_per_slot": {
+          "treatment": 80.95337837837837,
+          "comparator": 36.020648648648645,
+          "paired_delta": 44.93272972972973,
+          "ci95": [
+            36.05274054054054,
+            54.21716148648648
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 328523.5,
+          "comparator": 328523.5,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 103809.7,
+          "comparator": 102201.3,
+          "paired_delta": 1608.4,
+          "ci95": [
+            509.25750000000005,
+            2618.7475
+          ],
+          "seeds": 10,
+          "wins": 8,
+          "ties": 0,
+          "losses": 2
+        },
+        "bytes_c2": {
+          "treatment": 324168.2,
+          "comparator": 338859,
+          "paired_delta": -14690.8,
+          "ci95": [
+            -21522.44,
+            -8580.825
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        }
+      },
+      "cheap_vs_psis": {
+        "on_time_fraction": {
+          "treatment": 0.998798082669918,
+          "comparator": 0.998798082669918,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 986.4999999999998,
+          "comparator": 986.4999999999998,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 0.5912332138848114,
+          "comparator": 0.5912332138848114,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 2010.0,
+          "comparator": 2010.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.9953409623672625,
+          "comparator": 0.9953409623672625,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 80.9144054054054,
+          "comparator": 68.42624324324325,
+          "paired_delta": 12.488162162162158,
+          "ci95": [
+            7.592539864864857,
+            17.75769459459459
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "bytes_c0": {
+          "treatment": 328523.5,
+          "comparator": 328523.5,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 103809.7,
+          "comparator": 103809.7,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c2": {
+          "treatment": 324168.2,
+          "comparator": 324168.2,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      }
+    },
+    "steady": {
+      "psis": {
+        "on_time_fraction": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 120.0,
+          "comparator": 120.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1030.0,
+          "comparator": 1030.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.998103428900041,
+          "comparator": 0.998103428900041,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 29.826297297297298,
+          "comparator": 23.51927027027027,
+          "paired_delta": 6.307027027027027,
+          "ci95": [
+            3.538368243243244,
+            9.16904797297297
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "bytes_c0": {
+          "treatment": 200513.9,
+          "comparator": 200513.9,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 114762.6,
+          "comparator": 114762.6,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c2": {
+          "treatment": 342624.6,
+          "comparator": 342624.6,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      },
+      "cheap": {
+        "on_time_fraction": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 120.0,
+          "comparator": 120.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1030.0,
+          "comparator": 1030.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.998103428900041,
+          "comparator": 0.998103428900041,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 29.826297297297298,
+          "comparator": 29.93475675675676,
+          "paired_delta": -0.10845945945945985,
+          "ci95": [
+            -1.752157432432433,
+            1.5685351351351344
+          ],
+          "seeds": 10,
+          "wins": 5,
+          "ties": 0,
+          "losses": 5
+        },
+        "bytes_c0": {
+          "treatment": 200513.9,
+          "comparator": 200513.9,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 114762.6,
+          "comparator": 114762.6,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c2": {
+          "treatment": 342624.6,
+          "comparator": 342624.6,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      },
+      "edf": {
+        "on_time_fraction": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 120.0,
+          "comparator": 126.70000000000016,
+          "paired_delta": -6.700000000000159,
+          "ci95": [
+            -20.100000000000477,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 9,
+          "losses": 1
+        },
+        "optional_completion": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1030.0,
+          "comparator": 1032.5,
+          "paired_delta": -2.5,
+          "ci95": [
+            -7.5,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 9,
+          "losses": 1
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.998103428900041,
+          "comparator": 1.0,
+          "paired_delta": -0.0018965710999590212,
+          "ci95": [
+            -0.002610659213300685,
+            -0.001231243275327898
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "rank_us_per_slot": {
+          "treatment": 29.826297297297298,
+          "comparator": 17.22635135135135,
+          "paired_delta": 12.599945945945946,
+          "ci95": [
+            9.236608108108108,
+            15.415775
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 200513.9,
+          "comparator": 200513.9,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 114762.6,
+          "comparator": 377383.8,
+          "paired_delta": -262621.2,
+          "ci95": [
+            -270853.22,
+            -255311.1925
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 0,
+          "losses": 10
+        },
+        "bytes_c2": {
+          "treatment": 342624.6,
+          "comparator": 342624.6,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      },
+      "edf_transformed": {
+        "on_time_fraction": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 120.0,
+          "comparator": 120.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1030.0,
+          "comparator": 1030.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.998103428900041,
+          "comparator": 0.998067224198409,
+          "paired_delta": 3.6204701631981086e-05,
+          "ci95": [
+            -0.00012309842844748813,
+            0.0002591629892384675
+          ],
+          "seeds": 10,
+          "wins": 4,
+          "ties": 1,
+          "losses": 5
+        },
+        "rank_us_per_slot": {
+          "treatment": 29.826297297297298,
+          "comparator": 8.771486486486486,
+          "paired_delta": 21.05481081081081,
+          "ci95": [
+            19.39635810810811,
+            23.13357364864865
+          ],
+          "seeds": 10,
+          "wins": 10,
+          "ties": 0,
+          "losses": 0
+        },
+        "bytes_c0": {
+          "treatment": 200513.9,
+          "comparator": 200513.9,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 114762.6,
+          "comparator": 114802,
+          "paired_delta": -39.4,
+          "ci95": [
+            -235.315,
+            120.30249999999995
+          ],
+          "seeds": 10,
+          "wins": 6,
+          "ties": 1,
+          "losses": 3
+        },
+        "bytes_c2": {
+          "treatment": 342624.6,
+          "comparator": 342624.6,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      },
+      "cheap_vs_psis": {
+        "on_time_fraction": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "p99_ms": {
+          "treatment": 120.0,
+          "comparator": 120.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "optional_completion": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_aoi_ms": {
+          "treatment": 1030.0,
+          "comparator": 1030.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "critical_jain": {
+          "treatment": 1.0,
+          "comparator": 1.0,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "snapshot_jain": {
+          "treatment": 0.998103428900041,
+          "comparator": 0.998103428900041,
+          "paired_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "rank_us_per_slot": {
+          "treatment": 29.93475675675676,
+          "comparator": 23.51927027027027,
+          "paired_delta": 6.415486486486487,
+          "ci95": [
+            3.2374810810810812,
+            9.914319594594597
+          ],
+          "seeds": 10,
+          "wins": 9,
+          "ties": 0,
+          "losses": 1
+        },
+        "bytes_c0": {
+          "treatment": 200513.9,
+          "comparator": 200513.9,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c1": {
+          "treatment": 114762.6,
+          "comparator": 114762.6,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        },
+        "bytes_c2": {
+          "treatment": 342624.6,
+          "comparator": 342624.6,
+          "paired_delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": 10,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0
+        }
+      }
+    }
+  }
+}

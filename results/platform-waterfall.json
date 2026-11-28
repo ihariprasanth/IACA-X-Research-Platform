@@ -1,0 +1,41 @@
+{
+  "traceEvents": [
+    {
+      "name": "reserve_wait_ms",
+      "ph": "X",
+      "pid": 1,
+      "tid": 1,
+      "ts": 0.0,
+      "dur": 407.2000156156719
+    },
+    {
+      "name": "reserve_service_ms",
+      "ph": "X",
+      "pid": 1,
+      "tid": 1,
+      "ts": 407.2000156156719,
+      "dur": 1724.2999747395515
+    },
+    {
+      "name": "confirm_wait_ms",
+      "ph": "X",
+      "pid": 1,
+      "tid": 1,
+      "ts": 2131.4999903552234,
+      "dur": 5044.600053224713
+    },
+    {
+      "name": "confirm_service_ms",
+      "ph": "X",
+      "pid": 1,
+      "tid": 1,
+      "ts": 7176.100043579936,
+      "dur": 1003.5999584943056
+    }
+  ],
+  "displayTimeUnit": "ms",
+  "metadata": {
+    "trace_id": "5baa27f312714a7bb86f9bb6c828a9d2",
+    "origin": "reservation admission, relative microseconds"
+  }
+}

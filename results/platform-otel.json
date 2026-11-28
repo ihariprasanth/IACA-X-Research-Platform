@@ -1,0 +1,138 @@
+{
+    "name": "reserve_wait_ms",
+    "context": {
+        "trace_id": "0xdd61b5539d103fc40be46fdeaa4463db",
+        "span_id": "0x82cd56ade5de4371",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x19111e72c6b13401",
+    "start_time": "1970-01-01T00:00:01.000000Z",
+    "end_time": "1970-01-01T00:00:01.000407Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {},
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.38.0",
+            "service.name": "iacax-staged-replay"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "reserve_service_ms",
+    "context": {
+        "trace_id": "0xdd61b5539d103fc40be46fdeaa4463db",
+        "span_id": "0x8a17389dda2f4e8c",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x19111e72c6b13401",
+    "start_time": "1970-01-01T00:00:01.000407Z",
+    "end_time": "1970-01-01T00:00:01.002131Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {},
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.38.0",
+            "service.name": "iacax-staged-replay"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "confirm_wait_ms",
+    "context": {
+        "trace_id": "0xdd61b5539d103fc40be46fdeaa4463db",
+        "span_id": "0xf85354a3d8e7d451",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x19111e72c6b13401",
+    "start_time": "1970-01-01T00:00:01.002131Z",
+    "end_time": "1970-01-01T00:00:01.007176Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {},
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.38.0",
+            "service.name": "iacax-staged-replay"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "confirm_service_ms",
+    "context": {
+        "trace_id": "0xdd61b5539d103fc40be46fdeaa4463db",
+        "span_id": "0x4802b1988b874266",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x19111e72c6b13401",
+    "start_time": "1970-01-01T00:00:01.007176Z",
+    "end_time": "1970-01-01T00:00:01.008180Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {},
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.38.0",
+            "service.name": "iacax-staged-replay"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "staged.checkout",
+    "context": {
+        "trace_id": "0xdd61b5539d103fc40be46fdeaa4463db",
+        "span_id": "0x19111e72c6b13401",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "1970-01-01T00:00:01.000000Z",
+    "end_time": "1970-01-01T00:00:01.008180Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "iacax.receipt.trace_id": "5baa27f312714a7bb86f9bb6c828a9d2",
+        "iacax.timestamps": "relative export; wall clock unavailable"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.38.0",
+            "service.name": "iacax-staged-replay"
+        },
+        "schema_url": ""
+    }
+}

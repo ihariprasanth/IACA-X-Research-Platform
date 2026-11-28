@@ -1,0 +1,53 @@
+{
+  "validation_seeds": [
+    601,
+    602,
+    603,
+    604,
+    605
+  ],
+  "holdout_seeds": [
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710
+  ],
+  "slots": 1000,
+  "fractions": [
+    0.125,
+    0.25,
+    0.375,
+    0.5
+  ],
+  "chosen": 0.125,
+  "validation_eligible": [
+    0.125,
+    0.25,
+    0.375,
+    0.5
+  ],
+  "optional_completion_delta_min": -0.02,
+  "parameters": {
+    "threshold": 0.6,
+    "alpha": 0.2
+  },
+  "minimum_critical_completion_gain": 0.01,
+  "maximum_critical_p99_delta_ms": 100,
+  "source_sha256": {
+    "experiments/admission.py": "ba90f58ce13bfd48ad9c6268dea1dd4b59e654e30442ddf15abc320a46b83264",
+    "results/research/config.json": "3235a010563a09314b8032693b759b49a98a5f5b7908a77732be17607ead2fd4",
+    "experiments/slot_engine.py": "0bcfa444dcab4a60550fc6a7e3effe205c6e416ec45302cae24ae9a1b06b294c",
+    "iacax/__init__.py": "b04931cac6f437432833ba174a30033e87512f55f596c74bd4c71f1aca1aaf38",
+    "iacax/benchmark.py": "62f64bfddfebe128ce59bc95183b263cdfc7489353e415e6a4970924c0b8280e",
+    "iacax/engine.py": "c5c587d802b189a1f89043e858b5ef216db8605d7b76b10e52d52625a23ec62a",
+    "iacax/model.py": "ddad43d342377464b546bfe43b53fe27085b479dd786a5be8ce37baf56992006",
+    "iacax/policy.py": "8e947501b755c9c31df13d017ffe4a5aa6b68c3e7146faa2c76974e598cf5b65",
+    "iacax/workload.py": "ef65fea52b9058fb1bc12704899cccc8dec6813d43c323e66f81aedd168547d8"
+  }
+}

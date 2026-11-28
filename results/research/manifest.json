@@ -1,0 +1,19 @@
+{
+  "python": "3.12.14",
+  "environment": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "git_commit": null,
+  "sources": {
+    "__init__.py": "b04931cac6f437432833ba174a30033e87512f55f596c74bd4c71f1aca1aaf38",
+    "benchmark.py": "62f64bfddfebe128ce59bc95183b263cdfc7489353e415e6a4970924c0b8280e",
+    "engine.py": "c5c587d802b189a1f89043e858b5ef216db8605d7b76b10e52d52625a23ec62a",
+    "model.py": "ddad43d342377464b546bfe43b53fe27085b479dd786a5be8ce37baf56992006",
+    "policy.py": "8e947501b755c9c31df13d017ffe4a5aa6b68c3e7146faa2c76974e598cf5b65",
+    "workload.py": "ef65fea52b9058fb1bc12704899cccc8dec6813d43c323e66f81aedd168547d8"
+  },
+  "duration_s": 299.57519920001505,
+  "runs": 765,
+  "dependency": "Python standard library",
+  "command": "python -m iacax.benchmark --out NEW_DIR --slots 1000 --seeds 101 102 103 104 105"
+}

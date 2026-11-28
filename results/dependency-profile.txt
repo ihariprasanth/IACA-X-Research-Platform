@@ -1,0 +1,112 @@
+
+original_dsr, development mixed seed 991
+         1751482 function calls (1751480 primitive calls) in 1.697 seconds
+
+   Ordered by: cumulative time
+   List reduced from 98 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.211    0.211    1.698    1.698 recovery_engine.py:11(simulate)
+      370    0.081    0.000    0.949    0.003 recovery.py:48(choose)
+      397    0.456    0.001    0.736    0.002 recovery.py:104(project)
+    25116    0.070    0.000    0.148    0.000 recovery.py:158(defer)
+      735    0.022    0.000    0.146    0.000 {built-in method builtins.sorted}
+   328896    0.128    0.000    0.128    0.000 {method 'get' of 'dict' objects}
+    27359    0.018    0.000    0.124    0.000 recovery_engine.py:133(<lambda>)
+    27359    0.064    0.000    0.106    0.000 policy.py:100(rank)
+   343483    0.090    0.000    0.090    0.000 model.py:107(channel)
+    59956    0.048    0.000    0.069    0.000 policy.py:71(defer)
+   188733    0.064    0.000    0.064    0.000 {method 'append' of 'list' objects}
+      370    0.005    0.000    0.058    0.000 recovery.py:36(budgets)
+   172587    0.055    0.000    0.055    0.000 model.py:55(category)
+     7924    0.022    0.000    0.054    0.000 recovery_engine.py:44(loss_allowed)
+      738    0.003    0.000    0.052    0.000 statistics.py:468(mean)
+     2511    0.019    0.000    0.050    0.000 {built-in method builtins.sum}
+    37166    0.031    0.000    0.044    0.000 recovery_engine.py:32(log)
+    88759    0.040    0.000    0.040    0.000 {built-in method builtins.min}
+
+
+
+dependency, development mixed seed 991
+         701927 function calls in 0.676 seconds
+
+   Ordered by: cumulative time
+   List reduced from 66 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.175    0.175    0.676    0.676 recovery_engine.py:11(simulate)
+      765    0.018    0.000    0.116    0.000 {built-in method builtins.sorted}
+    21209    0.053    0.000    0.115    0.000 recovery.py:158(defer)
+    23243    0.014    0.000    0.098    0.000 recovery_engine.py:133(<lambda>)
+    23243    0.052    0.000    0.084    0.000 policy.py:100(rank)
+      370    0.012    0.000    0.062    0.000 dependency.py:13(choose)
+       30    0.024    0.001    0.043    0.001 dependency.py:64(rollout)
+    32944    0.031    0.000    0.042    0.000 recovery_engine.py:32(log)
+     6438    0.016    0.000    0.040    0.000 recovery_engine.py:44(loss_allowed)
+    28071    0.022    0.000    0.031    0.000 policy.py:71(defer)
+    20924    0.023    0.000    0.031    0.000 <string>:2(__hash__)
+   103850    0.030    0.000    0.030    0.000 model.py:55(category)
+    21218    0.024    0.000    0.024    0.000 <string>:2(__init__)
+    52211    0.021    0.000    0.021    0.000 {built-in method builtins.min}
+    49942    0.019    0.000    0.019    0.000 {method 'get' of 'dict' objects}
+    66336    0.018    0.000    0.018    0.000 model.py:107(channel)
+      370    0.005    0.000    0.016    0.000 policy.py:32(observe)
+    43739    0.014    0.000    0.014    0.000 {method 'append' of 'list' objects}
+
+
+
+cheap, development mixed seed 991
+         648439 function calls in 0.688 seconds
+
+   Ordered by: cumulative time
+   List reduced from 62 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.198    0.198    0.688    0.688 recovery_engine.py:11(simulate)
+    21397    0.060    0.000    0.129    0.000 recovery.py:158(defer)
+      745    0.019    0.000    0.125    0.000 {built-in method builtins.sorted}
+    23308    0.015    0.000    0.107    0.000 recovery_engine.py:133(<lambda>)
+    23308    0.055    0.000    0.091    0.000 policy.py:100(rank)
+     6390    0.018    0.000    0.044    0.000 recovery_engine.py:44(loss_allowed)
+    32894    0.025    0.000    0.036    0.000 recovery_engine.py:32(log)
+    20822    0.026    0.000    0.034    0.000 <string>:2(__hash__)
+    97001    0.031    0.000    0.031    0.000 model.py:55(category)
+    21407    0.028    0.000    0.028    0.000 <string>:2(__init__)
+    21397    0.020    0.000    0.028    0.000 policy.py:71(defer)
+    50859    0.022    0.000    0.022    0.000 {built-in method builtins.min}
+      370    0.012    0.000    0.020    0.000 dependency.py:13(choose)
+      370    0.006    0.000    0.017    0.000 policy.py:32(observe)
+    36893    0.016    0.000    0.016    0.000 {method 'get' of 'dict' objects}
+    54126    0.016    0.000    0.016    0.000 model.py:107(channel)
+    43551    0.015    0.000    0.015    0.000 {method 'append' of 'list' objects}
+    21777    0.014    0.000    0.014    0.000 <string>:2(__eq__)
+
+
+
+psis, development mixed seed 991
+         548226 function calls in 0.505 seconds
+
+   Ordered by: cumulative time
+   List reduced from 57 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.170    0.170    0.505    0.505 recovery_engine.py:11(simulate)
+      735    0.017    0.000    0.114    0.000 {built-in method builtins.sorted}
+    23153    0.014    0.000    0.097    0.000 recovery_engine.py:133(<lambda>)
+    23153    0.051    0.000    0.083    0.000 policy.py:100(rank)
+     6327    0.015    0.000    0.038    0.000 recovery_engine.py:44(loss_allowed)
+    32868    0.024    0.000    0.034    0.000 recovery_engine.py:32(log)
+    20696    0.023    0.000    0.031    0.000 <string>:2(__hash__)
+    21067    0.016    0.000    0.023    0.000 policy.py:71(defer)
+    73043    0.022    0.000    0.022    0.000 model.py:55(category)
+    50534    0.020    0.000    0.020    0.000 {built-in method builtins.min}
+      370    0.005    0.000    0.016    0.000 policy.py:32(observe)
+    50845    0.014    0.000    0.014    0.000 model.py:107(channel)
+    43646    0.014    0.000    0.014    0.000 {method 'append' of 'list' objects}
+    33161    0.013    0.000    0.013    0.000 {method 'get' of 'dict' objects}
+     1185    0.004    0.000    0.011    0.000 recovery_engine.py:50(drop)
+     1109    0.006    0.000    0.011    0.000 {built-in method builtins.sum}
+      364    0.005    0.000    0.009    0.000 statistics.py:825(quantiles)
+    10348    0.005    0.000    0.008    0.000 model.py:111(budget_group)
+
+

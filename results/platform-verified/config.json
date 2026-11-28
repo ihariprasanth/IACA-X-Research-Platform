@@ -1,0 +1,44 @@
+{
+  "cases": [
+    [
+      false,
+      120
+    ],
+    [
+      false,
+      550
+    ],
+    [
+      true,
+      115
+    ],
+    [
+      true,
+      170
+    ]
+  ],
+  "policies": [
+    "fifo",
+    "edf",
+    "psis",
+    "gated"
+  ],
+  "repeats": 3,
+  "seconds": 2,
+  "reuse": true,
+  "source_sha256": {
+    "platform_lab/benchmark.py": "c7e62059df89df2d24a06f34e9e6fadc236d0f2ece9d4e2a877a402f852c1a74",
+    "platform_lab/client.py": "873e78f183066481c48181cdbe400c94c058203609f8a02a7cd35eda18282bc8",
+    "platform_lab/replay.py": "44603b1229fc2798426a4e230dd8198931e0fc48ca0108cae45f4097515322e3",
+    "platform_lab/server.py": "9e7e95ee1453c9c475a50dd84ad3795df6e6b202d621bb870c7147298877985c",
+    "platform_lab/store.py": "f3bf1fe70c09b8dcd350029bfd96481f4644ff422d47a9bb58b4e184e08a3529",
+    "staged/benchmark.py": "038420e6eac94db4049856dc237666200343a71d42a2068108b9867059c7dfca",
+    "staged/controlled.py": "dfd34737cb1772705391d3e4aeaffd5d570382fe3ac4f7bbc0829dbd7133fed8",
+    "staged/dispatch.py": "7f42c974dacf9a0f4b5d8ee5e6f470632c57867ec0974f3942199c0898740c92",
+    "staged/server.py": "c9699ff04198f27d207a45deecac831da6cff9a5a51c2ec73a7bc770b54938df",
+    "staged/soak.py": "0367fe40eff70a7b4c3ee2cb3caa5f07eec6e041b9ad2e7b232f4a8fff48e562",
+    "staged/store.py": "0b50eb3f53a9bab7a3195f8b03fc69c9a1c2ca913f42a6f5bd8e0fc018e941d7",
+    "staged/tick_screen.py": "13ea1dd2c39991c322b74a8ee819ce2524643bc88043943f7e39ecf26e527dd3",
+    "iacax/policy.py": "8e947501b755c9c31df13d017ffe4a5aa6b68c3e7146faa2c76974e598cf5b65"
+  }
+}

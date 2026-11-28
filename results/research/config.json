@@ -1,0 +1,78 @@
+{
+  "slots": 1000,
+  "slot_ms": 100,
+  "warmup_slots": 100,
+  "drain_slots": 40,
+  "queue_limit": 128,
+  "queue_bytes": 256000,
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "validation_seeds": [
+    31,
+    32
+  ],
+  "policies": [
+    "fifo",
+    "priority",
+    "fair",
+    "edf",
+    "reactive",
+    "adaptive",
+    "predictive",
+    "max_min",
+    "psis",
+    "no_prediction",
+    "no_uncertainty",
+    "no_fairness",
+    "no_freshness",
+    "no_representation",
+    "horizon_1",
+    "horizon_6",
+    "freshness_weight_4"
+  ],
+  "scenarios": [
+    "steady",
+    "ramp",
+    "flash",
+    "capacity_loss",
+    "optional_flood",
+    "slow_stock",
+    "noisy_neighbor",
+    "shift",
+    "retry_storm"
+  ],
+  "tuned_parameters": {
+    "reactive": {
+      "threshold": 0.6,
+      "alpha": 0.35
+    },
+    "adaptive": {
+      "threshold": 0.6,
+      "alpha": 0.2
+    },
+    "predictive": {
+      "threshold": 0.6,
+      "alpha": 0.2
+    },
+    "psis": {
+      "threshold": 0.6,
+      "alpha": 0.2
+    }
+  },
+  "sensitivity": {
+    "horizon_1": {
+      "horizon": 1
+    },
+    "horizon_6": {
+      "horizon": 6
+    },
+    "freshness_weight_4": {
+      "freshness_weight": 4
+    }
+  }
+}

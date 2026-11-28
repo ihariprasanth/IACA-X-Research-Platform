@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530">
+<rect width="900" height="530" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#17233b">
+<text x="55" y="28" font-size="20">Flash-sale trade-offs across test seeds</text>
+<text x="55" y="52">Red marker = Pareto frontier across bytes ↓, critical p99 ↓, completion ↑</text>
+<path d="M70 78v355h785" fill="none" stroke="#7d8796"/>
+<text x="69" y="72">Critical p99 (ms)</text>
+<text x="420" y="492">Total wire bytes (MB)</text>
+<text x="70.0" y="455">0.0</text>
+<text x="32" y="433.0">0</text>
+<text x="226.0" y="455">0.6</text>
+<text x="32" y="363.0">2759</text>
+<text x="382.0" y="455">1.3</text>
+<text x="32" y="293.0">5518</text>
+<text x="538.0" y="455">1.9</text>
+<text x="32" y="223.0">8276</text>
+<text x="694.0" y="455">2.5</text>
+<text x="32" y="153.0">11035</text>
+<text x="850.0" y="455">3.2</text>
+<text x="32" y="83.0">13794</text>
+<circle cx="741.2" cy="351.8" r="5" fill="#225ba4"/>
+<circle cx="740.6" cy="351.8" r="5" fill="#225ba4"/>
+<circle cx="748.3" cy="114.8" r="5" fill="#225ba4"/>
+<circle cx="736.3" cy="351.8" r="5" fill="#225ba4"/>
+<circle cx="570.9" cy="351.8" r="5" fill="#225ba4"/>
+<circle cx="570.9" cy="351.8" r="5" fill="#a52d24"/>
+<circle cx="570.9" cy="351.8" r="5" fill="#a52d24"/>
+<circle cx="742.1" cy="348.8" r="5" fill="#225ba4"/>
+<circle cx="568.9" cy="349.3" r="5" fill="#a52d24"/>
+<path d="M748.3,114.8L757.3,114.8" stroke="#225ba4" opacity=".5"/>
+<text x="757.3" y="118.8" fill="#225ba4">fair 65%</text>
+<path d="M742.1,348.8L751.1,348.8" stroke="#225ba4" opacity=".5"/>
+<text x="751.1" y="352.8" fill="#225ba4">max_min 64%</text>
+<path d="M568.9,349.3L577.9,364.8" stroke="#a52d24" opacity=".5"/>
+<text x="577.9" y="368.8" fill="#a52d24">psis 68%</text>
+<path d="M570.9,351.8L579.9,380.8" stroke="#a52d24" opacity=".5"/>
+<text x="579.9" y="384.8" fill="#a52d24">adaptive 67%</text>
+<path d="M570.9,351.8L579.9,396.8" stroke="#a52d24" opacity=".5"/>
+<text x="579.9" y="400.8" fill="#a52d24">predictive 67%</text>
+<path d="M570.9,351.8L579.9,412.8" stroke="#225ba4" opacity=".5"/>
+<text x="579.9" y="416.8" fill="#225ba4">reactive 67%</text>
+<path d="M736.3,351.8L745.3,428.8" stroke="#225ba4" opacity=".5"/>
+<text x="745.3" y="432.8" fill="#225ba4">edf 65%</text>
+<path d="M740.6,351.8L749.6,444.8" stroke="#225ba4" opacity=".5"/>
+<text x="749.6" y="448.8" fill="#225ba4">priority 65%</text>
+<path d="M741.2,351.8L750.2,460.8" stroke="#225ba4" opacity=".5"/>
+<text x="750.2" y="464.8" fill="#225ba4">fifo 64%</text>
+</g></svg>

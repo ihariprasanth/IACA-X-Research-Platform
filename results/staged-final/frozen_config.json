@@ -1,0 +1,39 @@
+{
+  "rates": [
+    60,
+    300,
+    550,
+    900
+  ],
+  "duration_s": 3,
+  "repeats": 3,
+  "policies": [
+    "fifo",
+    "edf",
+    "psis",
+    "dependency"
+  ],
+  "batching": "early-ready",
+  "sqlite_journal": "WAL",
+  "sqlite_sync": "FULL",
+  "clients": 28,
+  "queue_limit": 48,
+  "batch": 2,
+  "tick_s": 0.01,
+  "critical_deadline_ms": 140,
+  "background_deadline_ms": 180,
+  "promotion_window_ms": 70,
+  "critical_floor": 0.95,
+  "background_floor": 0.9,
+  "source_sha256": {
+    "staged/benchmark.py": "038420e6eac94db4049856dc237666200343a71d42a2068108b9867059c7dfca",
+    "staged/dispatch.py": "7f42c974dacf9a0f4b5d8ee5e6f470632c57867ec0974f3942199c0898740c92",
+    "staged/server.py": "c9699ff04198f27d207a45deecac831da6cff9a5a51c2ec73a7bc770b54938df",
+    "staged/store.py": "0b50eb3f53a9bab7a3195f8b03fc69c9a1c2ca913f42a6f5bd8e0fc018e941d7",
+    "staged/tick_screen.py": "13ea1dd2c39991c322b74a8ee819ce2524643bc88043943f7e39ecf26e527dd3",
+    "demo/server.py": "ccaf49a4d8f0473cf3a10ec7fe52b0d23733000cf0cb5346550bfe6b66270b8e",
+    "iacax/policy.py": "8e947501b755c9c31df13d017ffe4a5aa6b68c3e7146faa2c76974e598cf5b65",
+    "iacax/model.py": "ddad43d342377464b546bfe43b53fe27085b479dd786a5be8ce37baf56992006",
+    "iacax/benchmark.py": "62f64bfddfebe128ce59bc95183b263cdfc7489353e415e6a4970924c0b8280e"
+  }
+}

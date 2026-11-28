@@ -1,0 +1,2 @@
+# Keep the benchmark manifest hashes reproducible across Git checkouts.
+* -text

@@ -1,0 +1,65 @@
+{
+  "cases": {
+    "cpu_only": [
+      11,
+      12000
+    ],
+    "wire_only": [
+      32,
+      2100
+    ],
+    "mixed": [
+      13,
+      2350
+    ]
+  },
+  "holdout_seeds": [
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910
+  ],
+  "development_seeds": [
+    899
+  ],
+  "offered_slots": 330,
+  "horizon": 4,
+  "max_candidates_per_action": 2,
+  "psis_parameters": {
+    "threshold": 0.6,
+    "alpha": 0.2
+  },
+  "variants": {
+    "recovery": {},
+    "no_prediction": {
+      "prediction": false
+    },
+    "no_bottleneck_actions": {
+      "bottleneck_actions": false
+    },
+    "no_recovery_score": {
+      "recovery_score": false
+    }
+  },
+  "primary_comparator": "psis",
+  "min_critical_ontime_gain": 0.01,
+  "max_optional_completion_loss": 0.01,
+  "source_sha256": {
+    "results/research/config.json": "3235a010563a09314b8032693b759b49a98a5f5b7908a77732be17607ead2fd4",
+    "experiments/recovery.py": "55b94b5e183da67b9b7c3673c12f5ad818b85598ea31bf2a5be2dc3d4a923274",
+    "experiments/recovery_engine.py": "08e41d4e0627b553ab66df4ffa873437d56dc2c098cb2b32eecc1522501ecb89",
+    "experiments/recovery_trial.py": "bb502406c3595fd5c9baeeb44d759eee2519261faaa8cffca21277087b6333ce",
+    "iacax/__init__.py": "b04931cac6f437432833ba174a30033e87512f55f596c74bd4c71f1aca1aaf38",
+    "iacax/benchmark.py": "62f64bfddfebe128ce59bc95183b263cdfc7489353e415e6a4970924c0b8280e",
+    "iacax/engine.py": "c5c587d802b189a1f89043e858b5ef216db8605d7b76b10e52d52625a23ec62a",
+    "iacax/model.py": "ddad43d342377464b546bfe43b53fe27085b479dd786a5be8ce37baf56992006",
+    "iacax/policy.py": "8e947501b755c9c31df13d017ffe4a5aa6b68c3e7146faa2c76974e598cf5b65",
+    "iacax/workload.py": "ef65fea52b9058fb1bc12704899cccc8dec6813d43c323e66f81aedd168547d8"
+  }
+}

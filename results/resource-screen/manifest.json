@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "policies": [
+    "edf",
+    "predictive",
+    "psis"
+  ],
+  "runs": 120,
+  "offered_slots": 600,
+  "elapsed_s": 46.93784470000537,
+  "workload": "shift",
+  "workers": [
+    1,
+    4
+  ],
+  "source_sha256": {
+    "results/research/config.json": "3235a010563a09314b8032693b759b49a98a5f5b7908a77732be17607ead2fd4",
+    "experiments/worker_engine.py": "d67c50349c754e4ac78abfbeae5f38fcec272fcceb584f3dc9c6ec28a550284f",
+    "experiments/resource_screen.py": "47f5f00c5612b4358d60d896ce11991282a503de2ae268f0915e26d731929162",
+    "iacax/__init__.py": "b04931cac6f437432833ba174a30033e87512f55f596c74bd4c71f1aca1aaf38",
+    "iacax/benchmark.py": "62f64bfddfebe128ce59bc95183b263cdfc7489353e415e6a4970924c0b8280e",
+    "iacax/engine.py": "c5c587d802b189a1f89043e858b5ef216db8605d7b76b10e52d52625a23ec62a",
+    "iacax/model.py": "ddad43d342377464b546bfe43b53fe27085b479dd786a5be8ce37baf56992006",
+    "iacax/policy.py": "8e947501b755c9c31df13d017ffe4a5aa6b68c3e7146faa2c76974e598cf5b65",
+    "iacax/workload.py": "ef65fea52b9058fb1bc12704899cccc8dec6813d43c323e66f81aedd168547d8"
+  }
+}
